@@ -30,7 +30,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Page Partenaires : masquée (`visiblePages.partenaires` dans `src/config/site.ts`), à réafficher ou supprimer plus tard.
 - Bouton « remonter en haut » sur toutes les pages.
 - Nouveaux tarifs appliqués dès maintenant (plus de mention du 1er janvier 2027) :
-  - séances : 40 € les 30 min / 75 € l'heure (étudiant, sportif d'un club partenaire) ; 50 € / 95 € (salarié) ;
+  - séances : 40 € les 30 min / 70 € l'heure (étudiant, sportif d'un club partenaire) ; 50 € / 90 € (salarié) ;
   - Bilan de vos ressources : 250 € / 300 €, restitution comprise ;
   - entreprises : coaching individuel dès 200 € l'heure, équipe dès 1 100 € la demi-journée / 2 000 € la journée, le reste sur devis.
 - Page **Tarifs** (`/tarifs`) qui récapitule toutes les offres. Un prix modifié doit l'être sur cette page ET sur la page de l'offre.
@@ -74,7 +74,7 @@ Disponibles **courant janvier 2027**. Sabine enregistre elle-même les audios.
 
 - 12 thèmes, environ 1 heure chacun, chacun en 3 niveaux (débutant, intermédiaire, confirmé) : Objectifs, Respiration et cohérence cardiaque, Dialogue interne, Imagerie mentale, Posture, Routine de performance, Confiance en soi et estime de soi, Motivation, Gestion des émotions, Concentration et attention, Relaxation, Méditation.
 - Formule **Audios** : test fait seul, pas de séance incluse (sauf besoin) ; peut déboucher sur un accompagnement.
-- Formule **Audios + suivi** (4 mois) : séance d'1 h 30 par téléphone (tests), audios choisis selon les résultats, point de 30 min à 2 mois, séance de clôture de 30 min. Prix = audios + 225 € (étudiant, sportif club partenaire : 3 h à 75 €) ou + 285 € (salarié : 3 h à 95 €), 30 min d'analyse comprises.
+- Formule **Audios + suivi** (4 mois) : séance d'1 h 30 par téléphone (tests), audios choisis selon les résultats, point de 30 min à 2 mois, séance de clôture de 30 min. Prix = audios + 210 € (étudiant, sportif club partenaire : 3 h à 70 €) ou + 270 € (salarié : 3 h à 90 €), 30 min d'analyse comprises.
 - Bonus audio avec petits outils (ex. routine respiratoire du soir, ~10 min, carré magique + cohérence cardiaque).
 - Extrait gratuit : e-mail demandé (pour l'instant via un e-mail pré-rempli).
 - Autotest : **plus publié sur le site** (risque de copie). Il est envoyé par e-mail à qui le demande (bouton « Recevoir l'autotest par e-mail »). Le texte complet est dans un document privé Google Drive « Autotest – Audios de préparation mentale (réservé) », dossier « Epsilon by Sabine ». À terme : formulaire Wix + e-mail automatique.
