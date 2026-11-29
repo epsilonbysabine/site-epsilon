@@ -158,3 +158,9 @@ body:has(.variant-authentique), .variant-authentique body { background: #fff; }
 
 /* Contraste titres / textes : titres noirs, textes gris foncé */
 .variant-authentique { --heading: #0d0d0d; --body: #474747; color: var(--body); }
+
+/* Accueil : photo du sport à droite, photo de l'entreprise à gauche */
+@media (min-width: 56rem) {
+  .variant-authentique .directory-group:first-child { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
+  .variant-authentique .directory-group:first-child .directory-head { order: 2; }
+}

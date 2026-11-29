@@ -111,3 +111,9 @@ body:has(.variant-humain), .variant-humain body { background: #fbf8f4; }
 
 /* Contraste titres / textes */
 .variant-humain { --heading: #2a1052; --body: #4a4352; color: var(--body); }
+
+/* Accueil : photo du sport à droite, photo de l'entreprise à gauche */
+@media (min-width: 56rem) {
+  .variant-humain .directory-group:first-child { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
+  .variant-humain .directory-group:first-child .directory-head { order: 2; }
+}
