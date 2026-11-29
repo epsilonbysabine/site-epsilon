@@ -164,3 +164,10 @@ body:has(.variant-authentique), .variant-authentique body { background: #fff; }
   .variant-authentique .directory-group:first-child { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
   .variant-authentique .directory-group:first-child .directory-head { order: 2; }
 }
+
+/* Liens bien visibles : flèches de retour et liens en violet */
+.variant-authentique .text-link::after,
+.variant-authentique .quick-links a::after,
+.variant-authentique .directory-item strong::after { content: '→'; color: var(--violet); font-weight: 400; margin-left: 0.35rem; }
+.variant-authentique .quick-links a { color: var(--violet); font-weight: 600; text-decoration-thickness: 2px; }
+.variant-authentique .text-link { color: var(--violet); text-decoration-thickness: 2px; }

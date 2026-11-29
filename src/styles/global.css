@@ -510,3 +510,20 @@ ul, ol { margin: 0; padding-left: 1.2em; }
 :root { --heading: #1f0b4f; --body: #3d3852; }
 body { color: var(--body); }
 h1, h2, h3, h4 { color: var(--heading); }
+
+/* Liens bien visibles : on doit voir qu'on peut cliquer */
+main p a:not(.btn):not(.text-link),
+main li a:not(.btn):not(.text-link):not(.directory-item):not(.glass),
+main .note a {
+  color: var(--violet); font-weight: 600;
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.22em;
+  text-decoration-color: rgb(74 26 146 / 0.45);
+  border-radius: 0.2em; transition: background-color 0.15s, text-decoration-color 0.15s;
+}
+main p a:not(.btn):not(.text-link):hover,
+main li a:not(.btn):not(.text-link):not(.directory-item):not(.glass):hover,
+main .note a:hover { text-decoration-color: currentColor; background-color: rgb(74 26 146 / 0.08); }
+main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); text-decoration-color: rgb(255 255 255 / 0.5); }
+.text-link { color: var(--violet); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.25em; text-decoration-color: rgb(74 26 146 / 0.35); }
+.text-link:hover { text-decoration-color: currentColor; }
+.price-list.tarifs .tarif-label a { color: var(--violet); text-decoration-thickness: 2px; text-decoration-color: rgb(74 26 146 / 0.35); }
