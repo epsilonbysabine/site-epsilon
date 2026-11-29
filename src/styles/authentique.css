@@ -171,3 +171,6 @@ body:has(.variant-authentique), .variant-authentique body { background: #fff; }
 .variant-authentique .directory-item strong::after { content: '→'; color: var(--violet); font-weight: 400; margin-left: 0.35rem; }
 .variant-authentique .quick-links a { color: var(--violet); font-weight: 600; text-decoration-thickness: 2px; }
 .variant-authentique .text-link { color: var(--violet); text-decoration-thickness: 2px; }
+
+/* Plus de contraste entre le blanc et le crème */
+.variant-authentique { --mist: #efe8db; }

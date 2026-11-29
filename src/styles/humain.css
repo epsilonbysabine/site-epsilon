@@ -121,3 +121,6 @@ body:has(.variant-humain), .variant-humain body { background: #fbf8f4; }
 /* Liens bien visibles */
 .variant-humain .quick-links a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.25em; text-decoration-color: rgb(74 26 146 / 0.35); font-weight: 600; }
 .variant-humain .quick-links a:hover { text-decoration-color: currentColor; }
+
+/* Plus de contraste entre le blanc et le crème */
+.variant-humain { --paper: #fffdfa; --mist: #f1e3d1; }

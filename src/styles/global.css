@@ -527,3 +527,6 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 .text-link { color: var(--violet); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.25em; text-decoration-color: rgb(74 26 146 / 0.35); }
 .text-link:hover { text-decoration-color: currentColor; }
 .price-list.tarifs .tarif-label a { color: var(--violet); text-decoration-thickness: 2px; text-decoration-color: rgb(74 26 146 / 0.35); }
+
+/* Plus de contraste entre les fonds clairs et les sections teintées */
+:root { --paper: #fdfcff; --mist: #e9e2f8; }
