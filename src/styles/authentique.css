@@ -155,3 +155,6 @@ body:has(.variant-authentique), .variant-authentique body { background: #fff; }
 .variant-authentique .footer-bottom { border-top-color: var(--line); }
 .variant-authentique .back-to-top { border-radius: 0; background: var(--ink); border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
 .variant-authentique .back-to-top:hover { background: var(--violet); }
+
+/* Contraste titres / textes : titres noirs, textes gris foncé */
+.variant-authentique { --heading: #0d0d0d; --body: #474747; color: var(--body); }

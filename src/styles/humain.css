@@ -108,3 +108,6 @@ body:has(.variant-humain), .variant-humain body { background: #fbf8f4; }
 .variant-humain .form label { color: var(--ink-soft); }
 .variant-humain .form input, .variant-humain .form textarea { color: var(--ink); background: #fff; border-color: var(--line); }
 .variant-humain .back-to-top { background: var(--violet); border-color: transparent; }
+
+/* Contraste titres / textes */
+.variant-humain { --heading: #2a1052; --body: #4a4352; color: var(--body); }

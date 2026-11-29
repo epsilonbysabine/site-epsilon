@@ -505,3 +505,8 @@ ul, ol { margin: 0; padding-left: 1.2em; }
 .outils li { position: relative; padding-left: 1.4rem; line-height: 1.5; color: var(--ink-soft); }
 .outils li::before { content: ""; position: absolute; left: 0.2rem; top: 0.6em; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: var(--violet); }
 .outils strong { color: var(--ink); }
+
+/* Contraste titres / textes : titres foncés et teintés de violet, textes un ton plus doux */
+:root { --heading: #1f0b4f; --body: #3d3852; }
+body { color: var(--body); }
+h1, h2, h3, h4 { color: var(--heading); }
