@@ -31,7 +31,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Bouton « remonter en haut » sur toutes les pages.
 - Nouveaux tarifs appliqués dès maintenant (plus de mention du 1er janvier 2027) :
   - séances : 40 € les 30 min / 70 € l'heure (étudiant, sportif d'un club partenaire) ; 50 € / 90 € (salarié) ;
-  - Bilan de vos ressources : 250 € / 300 €, restitution comprise ;
+  - Bilan de vos ressources : 210 € / 270 €, restitution comprise ;
   - entreprises : coaching individuel dès 200 € l'heure, équipe dès 1 100 € la demi-journée / 2 000 € la journée, le reste sur devis.
 - Page **Tarifs** (`/tarifs`) qui récapitule toutes les offres. Un prix modifié doit l'être sur cette page ET sur la page de l'offre.
 - Pages entreprises : pas d'entretien offert, bouton « Demander un devis » (e-mail).
@@ -42,7 +42,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - À propos : « Epsilon est né de ces deux passions. »
 - Entretien professionnel : dessin des entretiens annuels retiré.
 - Entreprises : les **entretiens de parcours professionnel** ouvrent la page (grand bloc : accroche, « Ce que vous y gagnez », « Ce que dit la loi depuis le 26 octobre 2025 », boutons devis et page détaillée). Créativité et innovation : encadré au même niveau que « Réunions efficaces » et « Retour au travail après un burn-out ».
-- Bilan de vos ressources (page Préparation mentale) : restitution sans mention « comprise dans le tarif » ; prix sur deux lignes (250 € / 300 €).
+- Bilan de vos ressources (page Préparation mentale) : restitution sans mention « comprise dans le tarif » ; prix sur deux lignes (210 € / 270 €).
 - Bilan de vos ressources : **partie intégrante des séances**, première étape de tout accompagnement. Déroulé : entretien offert de 30 min, puis le bilan, puis le nombre de séances fixé par contrat.
 - Préparation mentale, « Pour qui ? » : sportifs (individuel ou équipe), étudiants et candidats aux concours, artistes, salariés et dirigeants d'entreprises, toute personne qui prépare un examen.
 - À propos : chargée de projets RH (déploiement d'un SIRH dans un groupe de plus de 1 000 salariés) ; ceinture noire de judo, ancienne gardienne de hockey sur glace ; diplôme universitaire de préparation mentale et psychologie du sportif (Université de Lille) mis en avant ; partie « Diplôme et certifications » : PNL (maître praticienne), hypnose ériksonnienne (praticienne), thérapies brèves (niveau maître praticien), formation de formateur.
