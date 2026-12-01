@@ -530,3 +530,9 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 
 /* Plus de contraste entre les fonds clairs et les sections teintées */
 :root { --paper: #fdfcff; --mist: #e9e2f8; }
+
+/* Accueil sur téléphone : portrait plus petit, carte sous la photo */
+@media (max-width: 40rem) {
+  .hero-portrait { width: min(62%, 15rem); }
+  .hero-portrait .portrait-card { position: static; width: auto; margin-top: 0.75rem; }
+}
