@@ -52,7 +52,8 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 
 ## Reste à faire
 
-- Choisir l'habillage (origine, chaleureux ou épuré), ou un mélange des deux.
+- Habillage choisi : **version chaleureuse** (`PUBLIC_VARIANT=humain`), réglée dans `netlify.toml`.
+- Mise en ligne : créer le site sur Netlify depuis le dépôt GitHub (branche `claude/epsilon-wix-headless-bsnt7h`), saisir `PUBLIC_WIX_CLIENT_ID`, puis brancher le domaine www.epsilonbysabine.com (DNS) et sortir le domaine de Wix.
 - Créer l'application OAuth dans Wix (Paramètres > Paramètres Headless) et fournir l'**identifiant client** ; autoriser le domaine du site dans cette application.
 - Facultatif : formulaire Wix Forms pour le contact (identifiant du formulaire).
 - Dans Wix Bookings : mettre l'entretien de 30 min à 0 €, renommer « Pack découverte » en « Bilan de vos ressources ».
