@@ -53,7 +53,11 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 ## Reste à faire
 
 - Habillage choisi : **version chaleureuse** (`PUBLIC_VARIANT=humain`), réglée dans `netlify.toml`.
-- Mise en ligne : créer le site sur Netlify depuis le dépôt GitHub (branche `claude/epsilon-wix-headless-bsnt7h`), saisir `PUBLIC_WIX_CLIENT_ID`, puis brancher le domaine www.epsilonbysabine.com (DNS) et sortir le domaine de Wix.
+- **Mise en ligne (prévue par Sabine, à midi)** :
+  1. Netlify : netlify.com > Sign up > Continuer avec GitHub > Add new site > Import an existing project > GitHub > dépôt `site-epsilon`, branche `claude/epsilon-wix-headless-bsnt7h` > Deploy (le reste est réglé par `netlify.toml`). Vérifier sur l'adresse provisoire `….netlify.app` et l'envoyer à Claude pour contrôle.
+  2. Wix : Paramètres > Paramètres Headless > Créer une application OAuth > copier l'identifiant client ; dans Netlify, Site configuration > Environment variables > `PUBLIC_WIX_CLIENT_ID`, puis relancer un déploiement. Sans lui, la réservation en ligne ne marche pas.
+  3. Avant la bascule : mettre à jour Wix Bookings (nouveaux prix, Bilan de vos ressources, atelier parents).
+  4. Domaine : Netlify > Domain management > Add a domain > `www.epsilonbysabine.com`, puis faire les réglages DNS indiqués chez le registraire du domaine (Wix ou autre). Garder l'abonnement Wix (blog, réservations).
 - Créer l'application OAuth dans Wix (Paramètres > Paramètres Headless) et fournir l'**identifiant client** ; autoriser le domaine du site dans cette application.
 - Facultatif : formulaire Wix Forms pour le contact (identifiant du formulaire).
 - Dans Wix Bookings : mettre l'entretien de 30 min à 0 €, renommer « Pack découverte » en « Bilan de vos ressources ».
