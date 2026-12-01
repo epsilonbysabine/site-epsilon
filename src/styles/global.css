@@ -540,3 +540,4 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 /* Photo d'illustration dans une colonne de section */
 .section-photo { width: 100%; max-width: 26rem; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); margin-top: 1.5rem; }
 @media (max-width: 40rem) { .section-photo { max-width: 16rem; } }
+.wide-photo { display: block; width: 100%; max-width: 40rem; aspect-ratio: 1200 / 781; object-fit: cover; border-radius: var(--radius); margin: 0 0 1.5rem; }
