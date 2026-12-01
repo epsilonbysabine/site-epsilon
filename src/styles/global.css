@@ -536,3 +536,7 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
   .hero-portrait { width: min(62%, 15rem); }
   .hero-portrait .portrait-card { position: static; width: auto; margin-top: 0.75rem; }
 }
+
+/* Photo d'illustration dans une colonne de section */
+.section-photo { width: 100%; max-width: 26rem; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); margin-top: 1.5rem; }
+@media (max-width: 40rem) { .section-photo { max-width: 16rem; } }
