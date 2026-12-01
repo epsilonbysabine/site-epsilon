@@ -67,6 +67,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - **Dépôt GitHub public** : le passer en privé (Settings › General › Danger Zone › Change visibility). L'historique contient l'ancienne version de l'autotest.
 - Page Tarifs : la ligne du Bilan indique encore « séance de restitution compris » ; à retirer et mettre le prix sur deux lignes ?
 - Environnement Claude : Unsplash, Légifrance et Service-Public ont été ajoutés aux adresses autorisées ; à retirer si inutiles.
+- Photos à utiliser plus tard : 6 photos d'un atelier en extérieur avec un groupe (sous les arbres, tableau de papier), rangées dans Google Drive › « Epsilon by Sabine » › « Photos pour le site (à utiliser plus tard) ». Pistes : pages Entreprises (cohésion d'équipe), Ateliers, Formations. Des personnes y sont reconnaissables : vérifier leur accord avant publication.
 
 ## Audios de préparation mentale (page `/audios`, en ligne sur le site)
 
