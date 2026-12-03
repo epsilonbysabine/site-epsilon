@@ -579,3 +579,7 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 @media (min-width: 56rem) { .split > .center-y { align-self: center; } }
 /* Centré sur la photo (et non sur toute la colonne titre + photo) */
 @media (min-width: 56rem) { .split > .beside-photo { margin-top: 11rem; } }
+/* Tarifs : titre de rubrique sur toute la largeur, au-dessus de la photo et des prix */
+.tarif-head { display: grid; gap: 0.5rem; margin-bottom: 1.5rem; }
+.tarif-head h2 { max-width: none; }
+.tarif-photo { margin-top: 0; }

@@ -74,13 +74,17 @@ const groupes: Groupe[] = [
   />
   {groupes.map((g, i) => (
     <section class={`section${i % 2 === 0 ? ' section-tint' : ''}`} id={g.id}>
-      <div class="wrap split">
-        <div class="stack sticky">
+      <div class="wrap">
+        <div class="tarif-head">
           <h2>{g.titre}</h2>
           {g.intro && <p>{g.intro}</p>}
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="stack sticky">
           {g.photo && <img class="section-photo wide tarif-photo" src={g.photo.src} alt={g.photo.alt} width={g.photo.w} height={g.photo.h} loading="lazy" />}
         </div>
-        <div class={g.id === 'audios' ? 'stack center-y beside-photo' : 'stack'}>
+        <div class={g.id === 'audios' ? 'stack center-y' : 'stack'}>
           <ul class="price-list tarifs">
             {g.lignes.map((l) => (
               <li>
