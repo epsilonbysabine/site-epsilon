@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+const themes = [
+  'Se fixer des objectifs clairs et précis pour l’année',
+  'Améliorer sa gestion des émotions',
+  'Augmenter sa confiance en soi',
+  'Se relaxer pour être plus performant',
+  'Optimiser sa concentration',
+  'Booster sa motivation',
+  'Savoir parler face à un jury',
+  'Communiquer efficacement dans un groupe, notamment pour un travail commun',
+];
+---
+<Base
+  title="Ateliers de préparation mentale pour étudiants | Epsilon"
+  description="Huit ateliers de préparation mentale pour étudiants : objectifs, émotions, confiance, relaxation, concentration, motivation, oral face à un jury. 2 h, de 6 à 10 personnes, 30 € par personne."
+>
+  <PageHead
+    links={[
+      { label: 'Les 8 thèmes', href: '#themes' },
+    ]}
+    eyebrow="Pour étudiants"
+    title="Ateliers de préparation mentale"
+    lead="Des ateliers pour aborder vos études, vos examens et vos oraux avec plus de sérénité et d'efficacité."
+  />
+  <section class="section section-tint" id="themes">
+    <div class="wrap split">
+      <div class="prose">
+        <p>
+          L'objectif est que chaque étudiant reparte d'un atelier avec des outils qu'il pourra utiliser en toute autonomie, pour réviser comme le jour de l'examen.
+        </p>
+        <p>Les ateliers peuvent être suivis indépendamment les uns des autres. Huit thèmes sont proposés au fil de l'année.</p>
+        <ul class="price-list">
+          <li><span>Prix</span><b>30 € par personne</b></li>
+          <li><span>Groupe</span><b>De 6 à 10 personnes</b></li>
+          <li><span>Durée</span><b>2 h</b></li>
+        </ul>
+        <p class="note">TVA non applicable.</p>
+        <p><a class="btn btn-primary" href="/book-online">Réserver un atelier</a></p>
+      </div>
+      <ol class="steps">
+        {themes.map((t) => <li><span style="align-self: center">{t}</span></li>)}
+      </ol>
+    </div>
+  </section>
+</Base>

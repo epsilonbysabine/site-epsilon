@@ -43,6 +43,7 @@ export const sitemap = [
       { label: 'Audios de préparation mentale', href: '/audios' },
       { label: 'Ateliers chez vous', href: '/ateliers-chez-vous' },
       { label: 'Ateliers pour sportifs', href: '/ateliers-preparation-mentale' },
+      { label: 'Ateliers pour étudiants', href: '/ateliers-etudiants' },
       { label: 'Atelier pour les parents', href: '/atelier-parents' },
       ...(visiblePages.ateliersDevPerso ? [{ label: 'Ateliers développement personnel', href: '/ateliers-developpement-personnel' }] : []),
       ...(visiblePages.partenaires ? [{ label: 'Mes partenaires', href: '/mespartenaires' }] : []),
@@ -85,6 +86,7 @@ export const contactForm = {
 export const parentPages: Record<string, { label: string; href: string }> = {
   '/ateliers-preparation-mentale': { label: 'Ateliers', href: '/ateliers' },
   '/atelier-parents': { label: 'Ateliers', href: '/ateliers' },
+  '/ateliers-etudiants': { label: 'Ateliers', href: '/ateliers' },
   '/ateliers-chez-vous': { label: 'Ateliers', href: '/ateliers' },
   '/ateliers-developpement-personnel': { label: 'Ateliers', href: '/ateliers' },
   '/entretien-professionnel': { label: 'Entreprises', href: '/coach-entreprise' },
