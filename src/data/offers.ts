@@ -25,10 +25,10 @@ export const offerGroups: OfferGroup[] = [
     items: [
       { title: 'Séances de préparation mentale', text: 'Un accompagnement sur mesure, qui commence par le Profil de performance, pour développer votre mental et performer au quotidien.', href: '/preparation-mentale#seances' },
       { title: 'Audios de préparation mentale', text: '12 thèmes en 3 niveaux, avec ou sans suivi. Disponibles courant janvier 2027.', href: '/audios' },
-      { title: 'Ateliers pour sportifs', text: '7 thèmes à suivre au fil de la saison.', href: '/ateliers-preparation-mentale' },
-      { title: 'Ateliers pour étudiants', text: '8 thèmes à suivre au fil de l’année.', href: '/ateliers-etudiants' },
-      { title: 'Ateliers pour parents', text: 'Accompagner un jeune compétiteur sans ajouter de pression.', href: '/atelier-parents' },
-      { title: 'Ateliers chez vous', text: '6 à 10 personnes à la maison, 25 € par personne.', href: '/ateliers-chez-vous' },
+      { title: 'Ateliers pour sportifs', text: 'Repartir avec des outils pour mieux gérer son stress et ses émotions, à l’entraînement comme en compétition. 7 thèmes au fil de la saison.', href: '/ateliers-preparation-mentale' },
+      { title: 'Ateliers pour étudiants', text: 'Repartir avec des outils pour réviser sereinement et aborder examens et oraux avec confiance. 8 thèmes au fil de l’année.', href: '/ateliers-etudiants' },
+      { title: 'Ateliers pour parents', text: 'Mieux comprendre ce que vit votre enfant et trouver votre juste place pour l’accompagner, sans ajouter de pression.', href: '/atelier-parents' },
+      { title: 'Ateliers chez vous', text: 'Entre amis ou en famille, chez vous : chacun repart avec des outils concrets à utiliser au quotidien. 6 à 10 personnes, 25 € par personne.', href: '/ateliers-chez-vous' },
     ],
   },
   {
