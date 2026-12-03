@@ -225,7 +225,7 @@ ul, ol { margin: 0; padding-left: 1.2em; }
 
 /* Accueil : héros */
 .hero { padding-block: clamp(3rem, 2rem + 4vw, 5.5rem); }
-.hero-grid { display: grid; gap: 3rem; align-items: center; }
+.hero-grid { display: grid; gap: 3rem; align-items: start; }
 .hero-copy { display: grid; gap: 1.75rem; align-content: center; }
 .hero h1 { display: grid; gap: 1.1rem; font-size: inherit; }
 .hero h1 .kicker { font-family: var(--font-body); font-size: var(--step--1); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lavender); line-height: 1.5; }
