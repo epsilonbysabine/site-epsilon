@@ -105,7 +105,7 @@ body:has(.variant-authentique), .variant-authentique body { background: #fff; }
 .variant-authentique .portrait-card q { display: none; }
 @media (min-width: 56rem) {
   .variant-authentique .hero-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; }
-  .variant-authentique .hero-portrait { order: -1; justify-self: stretch; width: 100%; }
+  .variant-authentique .hero-portrait { order: -1; justify-self: start; width: min(100%, 23rem); }
 }
 
 /* Sommaire sous le titre : liens soulignés */

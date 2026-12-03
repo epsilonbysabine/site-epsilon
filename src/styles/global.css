@@ -234,7 +234,7 @@ ul, ol { margin: 0; padding-left: 1.2em; }
 .proof { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; list-style: none; padding: 1.25rem 0 0; border-top: 1px solid rgb(255 255 255 / 0.12); font-size: var(--step--1); color: var(--on-dark-soft); }
 .proof li { display: flex; gap: 0.5rem; align-items: center; }
 .proof li::before { content: ''; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--lavender); }
-.hero-portrait { position: relative; justify-self: center; width: min(100%, 30rem); }
+.hero-portrait { position: relative; justify-self: center; width: min(100%, 23rem); }
 .hero-portrait .frame { padding: 0.55rem; }
 .hero-portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 14%; border-radius: calc(var(--radius) - 0.45rem); }
 .portrait-card { position: absolute; left: -1.25rem; bottom: 2.5rem; width: min(88%, 21rem); padding: 1.1rem 1.3rem; display: grid; gap: 0.35rem; }
@@ -568,5 +568,5 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 .portrait-card .who strong { font-size: inherit; }
 .portrait-card .who { font-size: 1rem; }
 .portrait-card q { margin-top: 0.15rem; }
-.hero { padding-bottom: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
-#offres { padding-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+.hero { padding-bottom: clamp(1rem, 0.5rem + 1.5vw, 1.75rem); }
+#offres { padding-top: clamp(1.5rem, 1rem + 1.5vw, 2.25rem); }
