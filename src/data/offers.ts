@@ -27,7 +27,7 @@ export const offerGroups: OfferGroup[] = [
       { title: 'Audios de préparation mentale', text: '12 thèmes en 3 niveaux, avec ou sans suivi. Disponibles courant janvier 2027.', href: '/audios' },
       { title: 'Ateliers pour sportifs', text: 'Sept thèmes à suivre au fil de la saison.', href: '/ateliers-preparation-mentale' },
       { title: 'Ateliers pour étudiants', text: 'Huit thèmes à suivre au fil de l’année.', href: '/ateliers-etudiants' },
-      { title: 'Ateliers pour les parents', text: 'Accompagner un jeune compétiteur sans ajouter de pression.', href: '/atelier-parents' },
+      { title: 'Ateliers pour parents', text: 'Accompagner un jeune compétiteur sans ajouter de pression.', href: '/atelier-parents' },
       { title: 'Ateliers chez vous', text: '6 à 10 personnes à la maison, 25 € par personne.', href: '/ateliers-chez-vous' },
     ],
   },

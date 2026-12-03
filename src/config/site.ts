@@ -44,7 +44,7 @@ export const sitemap = [
       { label: 'Ateliers chez vous', href: '/ateliers-chez-vous' },
       { label: 'Ateliers pour sportifs', href: '/ateliers-preparation-mentale' },
       { label: 'Ateliers pour étudiants', href: '/ateliers-etudiants' },
-      { label: 'Ateliers pour les parents', href: '/atelier-parents' },
+      { label: 'Ateliers pour parents', href: '/atelier-parents' },
       ...(visiblePages.ateliersDevPerso ? [{ label: 'Ateliers développement personnel', href: '/ateliers-developpement-personnel' }] : []),
       ...(visiblePages.partenaires ? [{ label: 'Mes partenaires', href: '/mespartenaires' }] : []),
     ],
