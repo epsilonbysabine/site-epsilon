@@ -1,7 +1,9 @@
 ---
-import { nav, sitemap, site } from '../config/site';
+import { nav, sitemap, site, parentPages } from '../config/site';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const isActive = (href: string) => path === href || path.startsWith(href + '/');
+const parentHref = parentPages[path]?.href;
+// Sur une sous-page, l'entrée du menu de la page parente reste soulignée.
+const isActive = (href: string) => path === href || path.startsWith(href + '/') || parentHref === href;
 ---
 <header class="site-header">
   <div class="wrap">

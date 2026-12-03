@@ -80,3 +80,15 @@ export const contactForm = {
     message: 'message',
   },
 };
+
+// Sous-pages : lien de retour vers la page dont elles dépendent, pour ne pas se perdre.
+export const parentPages: Record<string, { label: string; href: string }> = {
+  '/ateliers-preparation-mentale': { label: 'Ateliers', href: '/ateliers' },
+  '/atelier-parents': { label: 'Ateliers', href: '/ateliers' },
+  '/ateliers-chez-vous': { label: 'Ateliers', href: '/ateliers' },
+  '/ateliers-developpement-personnel': { label: 'Ateliers', href: '/ateliers' },
+  '/entretien-professionnel': { label: 'Entreprises', href: '/coach-entreprise' },
+  '/creativite-innovation': { label: 'Entreprises', href: '/coach-entreprise' },
+  '/clients': { label: 'À propos', href: '/a-propos' },
+  '/album-photo': { label: 'À propos', href: '/a-propos' },
+};

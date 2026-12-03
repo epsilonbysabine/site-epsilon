@@ -50,6 +50,11 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Contrat d'accompagnement en préparation mentale : document en ligne (https://claude.ai/artifact/MJYY3GU7J6t8gxMWH2pH7D), et en Word + PDF dans Google Drive, dossier « Epsilon by Sabine ». SIRET 521 832 972 00033 ; annulation 48 h ; paiement à la fin de chaque séance (espèces, carte, virement, pas de chèque) ; données conservées 3 ans ; bilan obligatoire ; pas de tableau. À déposer aussi dans OneDrive › Documents › Epsilon › Préparation mentale › Contrat (pas d'accès OneDrive depuis Claude).
 - Blog : aucune date de publication n'est affichée (ni sur les cartes, ni dans les articles), pour rester cohérent. Article « Partiels de janvier » : l'entretien offert est cité avant le bilan ; les audios sont annoncés pour les prochains examens, pas pour ceux de janvier.
 
+## Navigation (décision du 3 décembre 2026)
+
+- Les sommaires en haut de page ne contiennent que des liens vers la page elle-même (plus de liens vers d'autres pages, ex. Ateliers sportifs ne renvoie plus vers Atelier parents ni Ateliers chez vous).
+- Chaque sous-page affiche « ← Retour à la page … » en haut (table `parentPages` dans `src/config/site.ts`) : Ateliers (sportifs, parents, chez vous, dev perso), Entreprises (Entretien professionnel, Créativité & innovation), À propos (Témoignages, Album photos). Le menu garde la rubrique parente soulignée.
+
 ## Reste à faire
 
 - Visibilité : un seul site (pas plusieurs). Priorités conseillées : fiche Google Business Profile, avis Google, un article de blog par mois, liens depuis clubs, IMT, annuaires, presse locale, réseaux sociaux. Claude peut rédiger la fiche Google et un message type pour demander des avis.

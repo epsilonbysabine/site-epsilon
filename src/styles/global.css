@@ -546,3 +546,9 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 .atelier-figure { margin: 2.5rem 0 0; }
 .atelier-figure .wide-photo { aspect-ratio: 4 / 3; margin-bottom: 0.6rem; }
 .atelier-figure figcaption { color: var(--ink-soft); font-size: 0.95rem; font-style: italic; }
+
+/* Lien de retour des sous-pages */
+.back-link { margin: 0 0 -0.25rem; }
+.back-link a { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; color: var(--violet); text-decoration: none; font-size: .98rem; }
+.back-link a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.dark .back-link a { color: var(--lavender); }
