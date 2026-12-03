@@ -29,7 +29,6 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/') 
         <div class="menu-sheet">
           <nav class="wrap" aria-label="Navigation mobile">
             <ul class="menu-main">
-              <li><a href="/">Accueil</a></li>
               {nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
             </ul>
             <div class="menu-more">

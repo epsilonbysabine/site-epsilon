@@ -65,7 +65,9 @@ const views = pages
     const main = pick(p.html, /<main[^>]*>[\s\S]*<\/main>/).replace(/^<main[^>]*>/, '').replace(/<\/main>$/, '');
     const title = pick(p.html, /<title>[\s\S]*?<\/title>/).replace(/<\/?title>/g, '');
     const hasContact = p.html.includes('class="contact-band') ? (isPro(pick(p.html, contactRe)) ? 'pro' : isPrep(pick(p.html, contactRe)) ? 'prep' : 'true') : 'false';
-    return `<div class="view" data-view="${p.id}" data-title="${title.replace(/"/g, '&quot;')}" data-contact="${hasContact}" hidden>${rewrite(main)}</div>`;
+    // Rubrique du menu à souligner pour cette page (reprise du lien « aria-current » de son propre en-tête).
+    const navCur = (rewrite(pick(p.html, /<nav class="nav-desktop"[\s\S]*?<\/nav>/)).match(/href="#([^"]*)" aria-current="page"/) || [])[1] || '';
+    return `<div class="view" data-view="${p.id}" data-nav="${navCur}" data-title="${title.replace(/"/g, '&quot;')}" data-contact="${hasContact}" hidden>${rewrite(main)}</div>`;
   })
   .join('\n');
 
@@ -114,6 +116,10 @@ ${footer}
     slotPrep.hidden = view.dataset.contact !== 'prep';
     var changed = current !== null && current !== view;
     current = view;
+    Array.prototype.forEach.call(document.querySelectorAll('.nav-desktop a'), function (a) {
+      if (view.dataset.nav && a.getAttribute('href') === '#' + view.dataset.nav) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
     var menu = document.querySelector('.nav-mobile'); if (menu) menu.open = false;
     if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
     if (anchor) {
