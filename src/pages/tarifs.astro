@@ -80,7 +80,7 @@ const groupes: Groupe[] = [
           {g.intro && <p>{g.intro}</p>}
           {g.photo && <img class="section-photo wide tarif-photo" src={g.photo.src} alt={g.photo.alt} width={g.photo.w} height={g.photo.h} loading="lazy" />}
         </div>
-        <div class="stack">
+        <div class={g.id === 'audios' ? 'stack center-y beside-photo' : 'stack'}>
           <ul class="price-list tarifs">
             {g.lignes.map((l) => (
               <li>

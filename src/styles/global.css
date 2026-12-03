@@ -577,3 +577,5 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 .variant-humain .section.flush-bottom,
 .variant-humain main > .section-tint:last-child { padding-bottom: 0; }
 @media (min-width: 56rem) { .split > .center-y { align-self: center; } }
+/* Centré sur la photo (et non sur toute la colonne titre + photo) */
+@media (min-width: 56rem) { .split > .beside-photo { margin-top: 11rem; } }
