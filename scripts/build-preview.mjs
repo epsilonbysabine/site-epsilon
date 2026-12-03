@@ -54,13 +54,17 @@ const contact = rewrite(pick(home, contactRe));
 const proPage = pages.find((p) => p.id === 'coach-entreprise');
 const contactPro = proPage ? rewrite(pick(proPage.html, contactRe)) : contact;
 const isPro = (html) => html.includes('Demander un devis');
+// La page Préparation mentale garde l'entretien offert de 30 min dans son bloc contact.
+const prepPage = pages.find((p) => p.id === 'preparation-mentale');
+const contactPrep = prepPage ? rewrite(pick(prepPage.html, contactRe)) : contact;
+const isPrep = (html) => html.includes('entretien offert');
 const footer = rewrite(pick(home, /<footer[\s\S]*?<\/footer>/));
 
 const views = pages
   .map((p) => {
     const main = pick(p.html, /<main[^>]*>[\s\S]*<\/main>/).replace(/^<main[^>]*>/, '').replace(/<\/main>$/, '');
     const title = pick(p.html, /<title>[\s\S]*?<\/title>/).replace(/<\/?title>/g, '');
-    const hasContact = p.html.includes('class="contact-band') ? (isPro(pick(p.html, contactRe)) ? 'pro' : 'true') : 'false';
+    const hasContact = p.html.includes('class="contact-band') ? (isPro(pick(p.html, contactRe)) ? 'pro' : isPrep(pick(p.html, contactRe)) ? 'prep' : 'true') : 'false';
     return `<div class="view" data-view="${p.id}" data-title="${title.replace(/"/g, '&quot;')}" data-contact="${hasContact}" hidden>${rewrite(main)}</div>`;
   })
   .join('\n');
@@ -80,12 +84,14 @@ ${views}
 </main>
 <div id="contact-slot">${contact}</div>
 <div id="contact-slot-pro" hidden>${contactPro.replace('id="contact"', 'id="contact-pro"')}</div>
+<div id="contact-slot-prep" hidden>${contactPrep.replace('id="contact"', 'id="contact-prep"')}</div>
 ${footer}
 <script>
 (function () {
   var views = Array.prototype.slice.call(document.querySelectorAll('.view'));
   var slot = document.getElementById('contact-slot');
   var slotPro = document.getElementById('contact-slot-pro');
+  var slotPrep = document.getElementById('contact-slot-prep');
   var current = null;
   function show() {
     var raw = decodeURIComponent(location.hash.slice(1)) || 'accueil';
@@ -105,6 +111,7 @@ ${footer}
     views.forEach(function (v) { v.hidden = v !== view; });
     slot.hidden = view.dataset.contact !== 'true';
     slotPro.hidden = view.dataset.contact !== 'pro';
+    slotPrep.hidden = view.dataset.contact !== 'prep';
     var changed = current !== null && current !== view;
     current = view;
     var menu = document.querySelector('.nav-mobile'); if (menu) menu.open = false;

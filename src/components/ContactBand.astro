@@ -4,9 +4,11 @@ import { pick } from '../lib/variant';
 const formId = import.meta.env.PUBLIC_WIX_FORM_ID;
 const clientId = import.meta.env.PUBLIC_WIX_CLIENT_ID;
 const showForm = Boolean(formId && clientId);
-interface Props { audience?: 'particuliers' | 'entreprises' }
+// « preparation » : seule la préparation mentale propose l'entretien offert de 30 min.
+interface Props { audience?: 'particuliers' | 'entreprises' | 'preparation' }
 const { audience = 'particuliers' } = Astro.props;
 const pro = audience === 'entreprises';
+const prep = audience === 'preparation';
 const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de devis')}`;
 ---
 <section class="contact-band section dark aura" id="contact">
@@ -17,12 +19,16 @@ const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de
       <p class="lead">
         {pro
           ? "Chaque intervention fait l'objet d'un devis, construit selon les besoins de votre entreprise. Appelez-moi ou écrivez-moi pour en parler."
-          : 'Un premier échange de 30 minutes, offert, suffit pour voir si nous pouvons travailler ensemble. Appelez-moi ou réservez directement un créneau.'}
+          : prep
+            ? 'Un premier échange de 30 minutes, offert, suffit pour voir si nous pouvons travailler ensemble. Appelez-moi ou réservez directement un créneau.'
+            : 'Une question, un projet ? Appelez-moi, écrivez-moi ou réservez directement un créneau.'}
       </p>
       <div class="btn-row" style="margin-top: 0.5rem">
         {pro
           ? <a class="btn btn-primary" href={devisHref}>Demander un devis</a>
-          : <a class="btn btn-primary" href="/book-online">Réserver mon entretien offert de 30&nbsp;min</a>}
+          : prep
+            ? <a class="btn btn-primary" href="/book-online">Réserver mon entretien offert de 30&nbsp;min</a>
+            : <a class="btn btn-primary" href="/book-online">Prendre rendez-vous</a>}
         <a class="btn btn-glass-dark" href={site.phoneHref}>Appeler le {site.phone}</a>
       </div>
     </div>

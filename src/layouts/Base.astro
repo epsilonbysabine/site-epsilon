@@ -16,7 +16,7 @@ interface Props {
   title: string;
   description?: string;
   contact?: boolean;
-  audience?: 'particuliers' | 'entreprises';
+  audience?: 'particuliers' | 'entreprises' | 'preparation';
   image?: string;
 }
 const { title, description = '', contact = true, audience = 'particuliers', image = '/images/sabine-portrait.jpg' } = Astro.props;

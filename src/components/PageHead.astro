@@ -7,8 +7,8 @@ interface Props {
   title: string;
   lead?: string;
   cta?: boolean;
-  /** « entreprises » : pas d'entretien offert, on propose un devis. */
-  audience?: 'particuliers' | 'entreprises';
+  /** « entreprises » : devis. « preparation » : entretien offert de 30 min (préparation mentale uniquement). */
+  audience?: 'particuliers' | 'entreprises' | 'preparation';
   links?: { label: string; href: string }[];
 }
 const { eyebrow, title, lead, cta = true, links = [], audience = 'particuliers' } = Astro.props;
@@ -33,7 +33,9 @@ const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de
       <div class="btn-row">
         {audience === 'entreprises'
           ? <a class="btn btn-primary" href={devisHref}>Demander un devis</a>
-          : <a class="btn btn-primary" href="/book-online">Réserver mon entretien offert de 30&nbsp;min</a>}
+          : audience === 'preparation'
+            ? <a class="btn btn-primary" href="/book-online">Réserver mon entretien offert de 30&nbsp;min</a>
+            : <a class="btn btn-primary" href="/book-online">Prendre rendez-vous</a>}
         <a class="btn btn-glass" href={site.phoneHref}>Appeler le {site.phone}</a>
       </div>
     )}

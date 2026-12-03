@@ -55,6 +55,12 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Les sommaires en haut de page ne contiennent que des liens vers la page elle-même (plus de liens vers d'autres pages, ex. Ateliers sportifs ne renvoie plus vers Atelier parents ni Ateliers chez vous).
 - Chaque sous-page affiche « ← Retour à la page … » en haut (table `parentPages` dans `src/config/site.ts`) : Ateliers (sportifs, parents, chez vous, dev perso), Entreprises (Entretien professionnel, Créativité & innovation), À propos (Témoignages, Album photos). Le menu garde la rubrique parente soulignée.
 
+## Entretien offert de 30 minutes (décision du 3 décembre 2026)
+
+- Réservé à la **préparation mentale** : bouton et bloc contact « Réserver mon entretien offert de 30 min » uniquement sur la page Préparation mentale (`audience="preparation"`), la ligne « Premier entretien » de la page Tarifs (groupe Préparation mentale) et l'article sur les partiels.
+- Partout ailleurs (accueil, ateliers, audios, à propos, blog…) : bouton « Prendre rendez-vous » ; entreprises : « Demander un devis ».
+- Dans Wix Bookings : retirer « Entretien de 30 minutes offert » de la prestation « Coaching entreprise » (déjà noté plus bas).
+
 ## Reste à faire
 
 - Visibilité : un seul site (pas plusieurs). Priorités conseillées : fiche Google Business Profile, avis Google, un article de blog par mois, liens depuis clubs, IMT, annuaires, presse locale, réseaux sociaux. Claude peut rédiger la fiche Google et un message type pour demander des avis.
