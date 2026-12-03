@@ -72,7 +72,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 
 ## Reste à faire
 
-- Wix Bookings, prestation « Préparation mentale collective étudiants » : ne garder que la phrase « Epsilon vous propose des ateliers collectifs de 2 h. » (durée passée de 2 h 30 à 2 h ; aussi dans le sous-titre) (plus d'horaires ni de liste ; déjà fait dans la copie locale du site).
+- Wix Bookings, prestation « Préparation mentale collective étudiants » : retirer les horaires (mardi et jeudi 9h30-12h, déroulé heure par heure) ; durée 2 h au lieu de 2 h 30 (sous-titre et première phrase) ; garder la liste « Durant ces différents ateliers vous apprendrez… ». Déjà fait dans la copie locale du site.
 
 - Blog Wix : dans l'article « Partiels de janvier », remplacer « Bilan de vos ressources » par « Profil de performance » (lien `/preparation-mentale#profil`) ; la copie locale du site est déjà corrigée.
 
