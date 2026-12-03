@@ -570,3 +570,5 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 .portrait-card q { margin-top: 0.15rem; }
 .hero { padding-bottom: clamp(1rem, 0.5rem + 1.5vw, 1.75rem); }
 #offres { padding-top: clamp(1.5rem, 1rem + 1.5vw, 2.25rem); }
+.section.tight-bottom { padding-bottom: clamp(2rem, 1.5rem + 2vw, 3rem); }
+.section.tight-top { padding-top: clamp(2rem, 1.5rem + 2vw, 3rem); }
