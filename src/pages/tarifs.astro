@@ -6,11 +6,12 @@ import PageHead from '../components/PageHead.astro';
 import { visiblePages } from '../config/site';
 
 interface Ligne { label: string; detail?: string; prix: string; href: string }
-interface Groupe { id: string; titre: string; intro?: string; lignes: Ligne[]; note?: string }
+interface Groupe { id: string; titre: string; intro?: string; photo?: { src: string; alt: string; w: number; h: number }; lignes: Ligne[]; note?: string }
 
 const groupes: Groupe[] = [
   {
     id: 'particuliers',
+    photo: { src: '/images/gardienne-hockey.jpg', alt: 'Gardienne de hockey sur glace concentrée devant son but', w: 1170, h: 1170 },
     titre: 'Préparation mentale individuelle',
     intro: 'Sportifs, étudiants, artistes et salariés.',
     lignes: [
@@ -22,6 +23,7 @@ const groupes: Groupe[] = [
   },
   {
     id: 'ateliers',
+    photo: { src: '/images/atelier-exterieur-sabine.jpg', alt: 'Sabine Djaouane anime un atelier en extérieur avec un groupe', w: 800, h: 600 },
     titre: 'Ateliers',
     intro: 'En petit groupe, pour repartir avec des outils concrets.',
     lignes: [
@@ -34,6 +36,7 @@ const groupes: Groupe[] = [
   },
   {
     id: 'audios',
+    photo: { src: '/images/audios-mer.jpg', alt: 'Mer calme au crépuscule, nuages reflétés dans l’eau', w: 1600, h: 1200 },
     titre: 'Audios de préparation mentale',
     intro: 'Disponibles courant janvier 2027.',
     lignes: [
@@ -43,6 +46,7 @@ const groupes: Groupe[] = [
   },
   {
     id: 'entreprises',
+    photo: { src: '/images/album-5.jpg', alt: "Sabine Djaouane avec l'équipe d'une entreprise cliente", w: 1200, h: 781 },
     titre: 'Entreprises',
     intro: 'Chaque intervention fait l’objet d’un devis adapté à vos besoins.',
     lignes: [
@@ -74,6 +78,7 @@ const groupes: Groupe[] = [
         <div class="stack sticky">
           <h2>{g.titre}</h2>
           {g.intro && <p>{g.intro}</p>}
+          {g.photo && <img class="section-photo wide tarif-photo" src={g.photo.src} alt={g.photo.alt} width={g.photo.w} height={g.photo.h} loading="lazy" />}
         </div>
         <div class="stack">
           <ul class="price-list tarifs">
