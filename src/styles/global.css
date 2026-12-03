@@ -552,3 +552,11 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 .back-link a { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; color: var(--violet); text-decoration: none; font-size: .98rem; }
 .back-link a:hover { text-decoration: underline; text-underline-offset: .2em; }
 .dark .back-link a { color: var(--lavender); }
+
+/* En-tête avec photo en face du titre (ex. Tarifs) */
+.page-head .contents { display: contents; }
+.page-head-text { display: grid; gap: 1.3rem; align-content: start; }
+.page-head-photo { width: 100%; height: auto; border-radius: var(--radius, 14px); object-fit: cover; aspect-ratio: 3 / 2; }
+@media (min-width: 900px) {
+  .page-head .page-head-media { grid-template-columns: 1.15fr 1fr; gap: clamp(2rem, 4vw, 4rem); align-items: center; }
+}

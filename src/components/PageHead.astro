@@ -10,13 +10,16 @@ interface Props {
   /** « entreprises » : devis. « preparation » : entretien offert de 30 min (préparation mentale uniquement). */
   audience?: 'particuliers' | 'entreprises' | 'preparation';
   links?: { label: string; href: string }[];
+  /** Photo affichée en face du titre (à droite sur ordinateur, dessous sur mobile). */
+  image?: { src: string; alt: string; width: number; height: number };
 }
-const { eyebrow, title, lead, cta = true, links = [], audience = 'particuliers' } = Astro.props;
+const { eyebrow, title, lead, cta = true, links = [], audience = 'particuliers', image } = Astro.props;
 const parent = parentPages[Astro.url.pathname.replace(/\/$/, '')];
 const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de devis')}`;
 ---
 <header class="page-head aura">
-  <div class="wrap">
+  <div class={image ? 'wrap page-head-media' : 'wrap'}>
+  <div class={image ? 'page-head-text' : 'contents'}>
     {parent && <p class="back-link"><a href={parent.href}>← Retour à la page {parent.label}</a></p>}
     {eyebrow && <p class="eyebrow">{eyebrow}</p>}
     <h1>{title}</h1>
@@ -39,5 +42,7 @@ const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de
         <a class="btn btn-glass" href={site.phoneHref}>Appeler le {site.phone}</a>
       </div>
     )}
+  </div>
+  {image && <img class="page-head-photo" src={image.src} alt={image.alt} width={image.width} height={image.height} />}
   </div>
 </header>
