@@ -197,7 +197,7 @@ ul, ol { margin: 0; padding-left: 1.2em; }
 .text-link:hover::after { transform: translateX(3px); }
 
 /* Sections */
-.section { padding-block: clamp(3.5rem, 2.5rem + 5vw, 7rem); }
+.section { padding-block: clamp(2.25rem, 1.5rem + 2.5vw, 3.75rem); }
 .section-tint { background: radial-gradient(45% 60% at 0% 0%, rgb(182 166 240 / 0.35), transparent 70%), radial-gradient(40% 55% at 100% 100%, rgb(214 200 255 / 0.5), transparent 70%), var(--mist); }
 .section-head { display: grid; gap: 0.9rem; max-width: 44rem; margin-bottom: clamp(2rem, 1.5rem + 2vw, 3.25rem); }
 .section-head.center { margin-inline: auto; text-align: center; justify-items: center; }
@@ -224,7 +224,7 @@ ul, ol { margin: 0; padding-left: 1.2em; }
 }
 
 /* Accueil : héros */
-.hero { padding-block: clamp(3rem, 2rem + 4vw, 5.5rem); }
+.hero { padding-block: clamp(2rem, 1.5rem + 2.5vw, 3.5rem); }
 .hero-grid { display: grid; gap: 3rem; align-items: start; }
 .hero-copy { display: grid; gap: 1.75rem; align-content: center; }
 .hero h1 { display: grid; gap: 1.1rem; font-size: inherit; }
@@ -330,7 +330,7 @@ ul, ol { margin: 0; padding-left: 1.2em; }
 .form-status { font-size: var(--step--1); min-height: 1.4em; color: var(--lavender); }
 
 /* En-tête de page intérieure */
-.page-head { padding-block: clamp(3rem, 2rem + 4vw, 5.5rem) clamp(2.5rem, 1.5rem + 3vw, 4rem); }
+.page-head { padding-block: clamp(2rem, 1.5rem + 2.5vw, 3.5rem) clamp(1.75rem, 1rem + 2vw, 2.75rem); }
 .page-head .wrap { display: grid; gap: 1.3rem; }
 .page-head h1 { font-size: var(--step-4); font-weight: 700; letter-spacing: -0.035em; line-height: 1.04; max-width: 20ch; }
 .page-head .btn-row { margin-top: 0.75rem; }
@@ -562,7 +562,7 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 }
 
 /* Section suivie directement du bloc contact de même couleur : pas de double espace */
-.section.flush-bottom { padding-bottom: 0; }
+.section.flush-bottom { padding-bottom: clamp(2rem, 1.5rem + 2vw, 3rem); }
 
 /* Accueil : nom et fonction sur une ligne, moins d'espace avant « Ce que je propose » */
 .portrait-card .who strong { font-size: inherit; }
@@ -572,3 +572,7 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 #offres { padding-top: clamp(1.5rem, 1rem + 1.5vw, 2.25rem); }
 .section.tight-bottom { padding-bottom: clamp(2rem, 1.5rem + 2vw, 3rem); }
 .section.tight-top { padding-top: clamp(2rem, 1.5rem + 2vw, 3rem); }
+
+/* Habillage chaleureux : la dernière section colorée et le bloc Contact ont le même fond, pas de double espace */
+.variant-humain .section.flush-bottom,
+.variant-humain main > .section-tint:last-child { padding-bottom: 0; }

@@ -92,7 +92,7 @@ body:has(.variant-authentique), .variant-authentique body { background: #fff; }
 .variant-authentique .form input, .variant-authentique .form textarea { border-radius: 0; background: #fff; color: var(--ink); }
 
 /* Accueil : la photo d'abord, le texte ensuite */
-.variant-authentique .hero { padding-block: clamp(2rem, 1.5rem + 3vw, 4rem); }
+.variant-authentique .hero { padding-block: clamp(2rem, 1.5rem + 2.5vw, 3.5rem); }
 .variant-authentique .hero h1 .kicker { text-transform: none; letter-spacing: 0; font-size: 1.05rem; font-weight: 500; color: var(--ink-soft); }
 .variant-authentique .hero h1 .display { color: var(--ink); font-weight: 700; letter-spacing: -0.035em; font-variation-settings: 'wdth' 86; }
 .variant-authentique .proof { border-top: 2px solid var(--ink); color: var(--ink); font-size: 1rem; }
@@ -142,7 +142,7 @@ body:has(.variant-authentique), .variant-authentique body { background: #fff; }
 .variant-authentique .price-list li { border-top-color: var(--line); }
 .variant-authentique .post-card .cover { background: var(--mist); color: var(--ink-soft); }
 .variant-authentique .post-card h3 { font-size: 1.3rem; }
-.variant-authentique .page-head { padding-block: clamp(2.5rem, 1.5rem + 3vw, 4.5rem) clamp(2rem, 1rem + 2vw, 3rem); border-bottom: 1px solid var(--line); }
+.variant-authentique .page-head { padding-block: clamp(2rem, 1.5rem + 2.5vw, 3.5rem) clamp(1.75rem, 1rem + 2vw, 2.75rem); border-bottom: 1px solid var(--line); }
 .variant-authentique .page-head h1 { font-size: clamp(2.3rem, 1.6rem + 3.2vw, 4rem); max-width: 22ch; }
 .variant-authentique .split > .sticky h2 { font-size: var(--step-3); }
 
