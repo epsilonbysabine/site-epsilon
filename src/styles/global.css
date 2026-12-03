@@ -563,3 +563,10 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 
 /* Section suivie directement du bloc contact de même couleur : pas de double espace */
 .section.flush-bottom { padding-bottom: 0; }
+
+/* Accueil : nom et fonction sur une ligne, moins d'espace avant « Ce que je propose » */
+.portrait-card .who strong { font-size: inherit; }
+.portrait-card .who { font-size: 1rem; }
+.portrait-card q { margin-top: 0.15rem; }
+.hero { padding-bottom: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+#offres { padding-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
