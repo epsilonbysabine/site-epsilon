@@ -17,8 +17,8 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Baseline : « Libérez et développez votre performance. »
 - Accroche de l'accueil : « Plus qu'une préparation ponctuelle, un apprentissage de tous les jours : mieux vous analyser, maîtriser vos outils, gagner en efficacité et performer, dans votre métier comme dans votre discipline. »
 - Premier entretien de 30 minutes : **offert**.
-- « Pack découverte » renommé « État des lieux mental », puis **« Bilan de vos ressources »** (analyse avant les séances).
-- Encart « Séances de préparation mentale » : « Un accompagnement sur mesure, qui commence par le Bilan de vos ressources, pour développer votre mental et performer au quotidien. » (plus de carte « Bilan » à part sur l'accueil).
+- « Pack découverte » renommé « État des lieux mental », puis « Bilan de vos ressources », puis **« Profil de performance »** (3 décembre 2026 : « ressources » faisait penser à l'argent). Phrase sous le titre : « Un point complet sur vos forces, vos freins et vos ressources, pour bâtir un accompagnement sur mesure. » Ancre de la page : `#profil`.
+- Encart « Séances de préparation mentale » : « Un accompagnement sur mesure, qui commence par le Profil de performance, pour développer votre mental et performer au quotidien. » (plus de carte « Bilan » à part sur l'accueil).
 - E-mail : epsilonbysabine@gmail.com
 - Zone : Avignon, partout en France métropolitaine et dans les DROM-COM.
 - Accueil allégé : accroche, liste de toutes les offres, logos clients, trois témoignages, contact. Sous le titre de chaque page, des liens directs vers ce qu'elle propose.
@@ -31,7 +31,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Bouton « remonter en haut » sur toutes les pages.
 - Nouveaux tarifs appliqués dès maintenant (plus de mention du 1er janvier 2027) :
   - séances : 40 € les 30 min / 70 € l'heure (étudiant, sportif d'un club partenaire) ; 50 € / 90 € (salarié) ;
-  - Bilan de vos ressources : 210 € / 270 €, restitution comprise ;
+  - Profil de performance : 210 € / 270 €, restitution comprise ;
   - entreprises : coaching individuel dès 200 € l'heure, équipe dès 1 100 € la demi-journée / 2 000 € la journée, le reste sur devis.
 - Page **Tarifs** (`/tarifs`) qui récapitule toutes les offres. Un prix modifié doit l'être sur cette page ET sur la page de l'offre.
 - Pages entreprises : pas d'entretien offert, bouton « Demander un devis » (e-mail).
@@ -42,8 +42,8 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - À propos : « Epsilon est né de ces deux passions. »
 - Entretien professionnel : dessin des entretiens annuels retiré.
 - Entreprises : les **entretiens de parcours professionnel** ouvrent la page (grand bloc : accroche, « Ce que vous y gagnez », « Ce que dit la loi depuis le 26 octobre 2025 », boutons devis et page détaillée). Créativité et innovation : encadré au même niveau que « Réunions efficaces » et « Retour au travail après un burn-out ».
-- Bilan de vos ressources (page Préparation mentale) : restitution sans mention « comprise dans le tarif » ; prix sur deux lignes (210 € / 270 €).
-- Bilan de vos ressources : **partie intégrante des séances**, première étape de tout accompagnement. Déroulé : entretien offert de 30 min, puis le bilan, puis le nombre de séances fixé par contrat.
+- Profil de performance (page Préparation mentale) : restitution sans mention « comprise dans le tarif » ; prix sur deux lignes (210 € / 270 €).
+- Profil de performance : **partie intégrante des séances**, première étape de tout accompagnement. Déroulé : entretien offert de 30 min, puis le bilan, puis le nombre de séances fixé par contrat.
 - Préparation mentale, « Pour qui ? » : sportifs (individuel ou équipe), étudiants et candidats aux concours, artistes, salariés et dirigeants d'entreprises, toute personne qui prépare un examen.
 - À propos : chargée de projets RH (déploiement d'un SIRH dans un groupe de plus de 1 000 salariés) ; ceinture noire de judo, ancienne gardienne de hockey sur glace ; diplôme universitaire de préparation mentale et psychologie du sportif (Université de Lille) mis en avant ; partie « Diplôme et certifications » : PNL (maître praticienne), hypnose ériksonnienne (praticienne), thérapies brèves (niveau maître praticien), formation de formateur.
 - Formations : partie « Écoles post-bac » (10 ans à l'IMT Lille Douai, aujourd'hui IMT Nord Europe ; plus de 90 % de satisfaction ; ateliers de créativité, communication, projets pratiques) et deux nouvelles recommandations d'étudiants (promotions 2021 et 2022). Les anciennes coordonnées (coaching-epsilon.net, ancien SIRET) ne sont pas utilisées.
@@ -54,7 +54,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 
 - Préparation mentale, « Comment se déroulent les séances » : « Ces résultats » (au lieu de « Ses ») ; « contrat » entre guillemets ; virgule après le premier « travailler ensemble » (au lieu des deux-points).
 - Préparation mentale, « Combien de temps ? » : phrase « Pour un sportif, par exemple… fixés ! » supprimée ; reste « Cela peut être ponctuel ou sur l'année, tout dépend de l'objectif fixé au début des séances. »
-- Bilan de vos ressources : deux étapes au lieu de trois. 1. Entretien semi-directif et tests. 2. Analyse, compte rendu écrit et restitution : « je retranscris, analyse vos réponses et rédige un compte rendu personnalisé qui vous sera présenté lors d'une séance de 30 minutes pour construire ensemble votre plan d'accompagnement. »
+- Profil de performance : deux étapes au lieu de trois. 1. Entretien semi-directif et tests. 2. Analyse, compte rendu écrit et restitution : « je retranscris, analyse vos réponses et rédige un compte rendu personnalisé qui vous sera présenté lors d'une séance de 30 minutes pour construire ensemble votre plan d'accompagnement. »
 - Créativité et innovation : la page commence par « La créativité et l'innovation sont des compétences essentielles pour naviguer dans un monde en constante évolution. » (plus de « Bienvenue sur ma page… »).
 - Entreprises, Qualité de vie au travail : commence par le bénéfice (« Des salariés qui trouvent du sens à leur travail sont plus sereins, plus engagés et moins exposés au stress. »), puis ce que fait Sabine, comme les autres cartes.
 - Tarif plein nommé « salarié, indépendant, dirigeant » partout (Tarifs, Préparation mentale, Audios, contrat), au lieu de « salarié et autres » / « autres ».
@@ -72,6 +72,8 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 
 ## Reste à faire
 
+- Blog Wix : dans l'article « Partiels de janvier », remplacer « Bilan de vos ressources » par « Profil de performance » (lien `/preparation-mentale#profil`) ; la copie locale du site est déjà corrigée.
+
 - Visibilité : un seul site (pas plusieurs). Priorités conseillées : fiche Google Business Profile, avis Google, un article de blog par mois, liens depuis clubs, IMT, annuaires, presse locale, réseaux sociaux. Claude peut rédiger la fiche Google et un message type pour demander des avis.
 - Copie inutile de l'aperçu épuré créée par erreur (https://claude.ai/artifact/Do81C2DL5tXu2N4tCzbsmg) : à supprimer si Sabine le confirme.
 - Photos manquantes : Entretien professionnel (entretien en tête-à-tête) et Ateliers chez vous (atelier dans un salon).
@@ -80,11 +82,11 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - **Mise en ligne (prévue par Sabine, à midi)** :
   1. Netlify : netlify.com > Sign up > Continuer avec GitHub > Add new site > Import an existing project > GitHub > dépôt `site-epsilon`, branche `claude/epsilon-wix-headless-bsnt7h` > Deploy (le reste est réglé par `netlify.toml`). Vérifier sur l'adresse provisoire `….netlify.app` et l'envoyer à Claude pour contrôle.
   2. Wix : Paramètres > Paramètres Headless > Créer une application OAuth > copier l'identifiant client ; dans Netlify, Site configuration > Environment variables > `PUBLIC_WIX_CLIENT_ID`, puis relancer un déploiement. Sans lui, la réservation en ligne ne marche pas.
-  3. Avant la bascule : mettre à jour Wix Bookings (nouveaux prix, Bilan de vos ressources, atelier parents).
+  3. Avant la bascule : mettre à jour Wix Bookings (nouveaux prix, Profil de performance, atelier parents).
   4. Domaine : Netlify > Domain management > Add a domain > `www.epsilonbysabine.com`, puis faire les réglages DNS indiqués chez le registraire du domaine (Wix ou autre). Garder l'abonnement Wix (blog, réservations).
 - Créer l'application OAuth dans Wix (Paramètres > Paramètres Headless) et fournir l'**identifiant client** ; autoriser le domaine du site dans cette application.
 - Facultatif : formulaire Wix Forms pour le contact (identifiant du formulaire).
-- Dans Wix Bookings : mettre l'entretien de 30 min à 0 €, renommer « Pack découverte » en « Bilan de vos ressources ».
+- Dans Wix Bookings : mettre l'entretien de 30 min à 0 €, renommer « Pack découverte » (ou « Bilan de vos ressources ») en « Profil de performance ».
 - Dans Wix Bookings : mettre les nouveaux prix ; créer l'atelier parents (4 thèmes) et les ateliers sportifs (30 €) ; corriger ou supprimer la prestation « coaching-entreprise » qui annonce un entretien de 30 min offert.
 - Accroche de la page Préparation mentale : à choisir. Proposition recommandée : « À compétence égale, la différence se fait par le mental. La préparation mentale développe vos ressources pour performer avec régularité : dans votre métier, votre sport ou vos études, au quotidien comme lors des échéances importantes. »
 - Atelier parents : valider les points rédigés par Claude pour chaque thème.
