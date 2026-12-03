@@ -18,9 +18,9 @@ const themes = [
   <PageHead
     links={[
       { label: 'Les 7 thèmes', href: '#themes' },
-      { label: 'Le premier atelier', href: '#premier' },
     ]}
     eyebrow="Pour sportifs"
+    image={{ src: '/images/album-1.jpg', alt: 'Sabine Djaouane anime un atelier de préparation mentale avec des sportifs, assis sur les tapis', width: 875, height: 539 }}
     title="Ateliers de préparation mentale"
     lead="Différents thèmes seront abordés tout le long de l'année sportive. Ces ateliers sont pour tous sportifs désireux de gagner en efficacité et en mieux-être (comme une meilleure gestion de son anxiété ou de son stress)."
   />
@@ -42,23 +42,6 @@ const themes = [
       <ol class="steps">
         {themes.map((t) => <li><span style="align-self: center">{t}</span></li>)}
       </ol>
-    </div>
-  </section>
-  <section class="section" id="premier">
-    <div class="wrap split">
-      <div class="stack">
-        <p class="eyebrow">Premier atelier</p>
-        <h2>Fixer ses objectifs pour une saison plus performante</h2>
-        <img class="section-photo wide" src="/images/album-1.jpg" alt="Sabine Djaouane anime un atelier de préparation mentale avec des sportifs, assis sur les tapis" loading="lazy" />
-      </div>
-      <ul class="prose">
-        <li>Permet de régler la direction et l'intensité de la motivation</li>
-        <li>Permet une évaluation de sa progression</li>
-        <li>Permet une prise de conscience de ses aptitudes mais aussi des obstacles à surmonter</li>
-        <li>Focus l'attention sur ce qui est important</li>
-        <li>Accroit l'effort chez le sportif</li>
-        <li>Favorise la mise au point de nouvelles stratégies d'apprentissage</li>
-      </ul>
     </div>
   </section>
 </Base>
