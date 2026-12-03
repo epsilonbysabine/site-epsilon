@@ -50,6 +50,15 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Contrat d'accompagnement en préparation mentale : document en ligne (https://claude.ai/artifact/MJYY3GU7J6t8gxMWH2pH7D), et en Word + PDF dans Google Drive, dossier « Epsilon by Sabine ». SIRET 521 832 972 00033 ; annulation 48 h ; paiement à la fin de chaque séance (espèces, carte, virement, pas de chèque) ; données conservées 3 ans ; bilan obligatoire ; pas de tableau. Tarif plein : « salarié, indépendant, dirigeant » (plus de « autres », comme sur le site ; mis à jour le 3 décembre 2026). À déposer aussi dans OneDrive › Documents › Epsilon › Préparation mentale › Contrat (pas d'accès OneDrive depuis Claude).
 - Blog : aucune date de publication n'est affichée (ni sur les cartes, ni dans les articles), pour rester cohérent. Article « Partiels de janvier » : l'entretien offert est cité avant le bilan ; les audios sont annoncés pour les prochains examens, pas pour ceux de janvier.
 
+## Textes modifiés (1er et 3 décembre 2026)
+
+- Préparation mentale, « Comment se déroulent les séances » : « Ces résultats » (au lieu de « Ses ») ; « contrat » entre guillemets ; virgule après le premier « travailler ensemble » (au lieu des deux-points).
+- Préparation mentale, « Combien de temps ? » : phrase « Pour un sportif, par exemple… fixés ! » supprimée ; reste « Cela peut être ponctuel ou sur l'année, tout dépend de l'objectif fixé au début des séances. »
+- Bilan de vos ressources : deux étapes au lieu de trois. 1. Entretien semi-directif et tests. 2. Analyse, compte rendu écrit et restitution : « je retranscris, analyse vos réponses et rédige un compte rendu personnalisé qui vous sera présenté lors d'une séance de 30 minutes pour construire ensemble votre plan d'accompagnement. »
+- Créativité et innovation : la page commence par « La créativité et l'innovation sont des compétences essentielles pour naviguer dans un monde en constante évolution. » (plus de « Bienvenue sur ma page… »).
+- Entreprises, Qualité de vie au travail : commence par le bénéfice (« Des salariés qui trouvent du sens à leur travail sont plus sereins, plus engagés et moins exposés au stress. »), puis ce que fait Sabine, comme les autres cartes.
+- Tarif plein nommé « salarié, indépendant, dirigeant » partout (Tarifs, Préparation mentale, Audios, contrat), au lieu de « salarié et autres » / « autres ».
+
 ## Navigation (décision du 3 décembre 2026)
 
 - Les sommaires en haut de page ne contiennent que des liens vers la page elle-même (plus de liens vers d'autres pages, ex. Ateliers sportifs ne renvoie plus vers Atelier parents ni Ateliers chez vous).
