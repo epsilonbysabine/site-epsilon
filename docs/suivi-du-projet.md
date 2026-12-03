@@ -57,7 +57,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Profil de performance : deux étapes au lieu de trois. 1. Entretien semi-directif et tests. 2. Analyse, compte rendu écrit et restitution : « je retranscris, analyse vos réponses et rédige un compte rendu personnalisé qui vous sera présenté lors d'une séance de 30 minutes pour construire ensemble votre plan d'accompagnement. »
 - Créativité et innovation : la page commence par « La créativité et l'innovation sont des compétences essentielles pour naviguer dans un monde en constante évolution. » (plus de « Bienvenue sur ma page… »).
 - Entreprises, Qualité de vie au travail : commence par le bénéfice (« Des salariés qui trouvent du sens à leur travail sont plus sereins, plus engagés et moins exposés au stress. »), puis ce que fait Sabine, comme les autres cartes.
-- Tarif plein nommé « salarié, indépendant, dirigeant » partout (Tarifs, Préparation mentale, Audios, contrat), au lieu de « salarié et autres » / « autres ».
+- Tarif plein nommé « salarié, indépendant, dirigeant, sportif d’un club non partenaire » partout (séances, Profil de performance, Audios + suivi ; pages Tarifs, Préparation mentale, Audios ; contrat en ligne, Word et PDF), au lieu de « salarié et autres » / « autres ».
 
 ## Navigation (décision du 3 décembre 2026)
 
