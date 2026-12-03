@@ -72,6 +72,8 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 
 ## Reste à faire
 
+- Wix Bookings, prestation « Préparation mentale collective étudiants » : retirer « Un mardi et un jeudi matin par mois de 9h30 à 12h » et le déroulé horaire (déjà retiré de la copie locale du site).
+
 - Blog Wix : dans l'article « Partiels de janvier », remplacer « Bilan de vos ressources » par « Profil de performance » (lien `/preparation-mentale#profil`) ; la copie locale du site est déjà corrigée.
 
 - Visibilité : un seul site (pas plusieurs). Priorités conseillées : fiche Google Business Profile, avis Google, un article de blog par mois, liens depuis clubs, IMT, annuaires, presse locale, réseaux sociaux. Claude peut rédiger la fiche Google et un message type pour demander des avis.
