@@ -70,6 +70,23 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Partout ailleurs (accueil, ateliers, audios, à propos, blog…) : bouton « Prendre rendez-vous » ; entreprises : « Demander un devis ».
 - Dans Wix Bookings : retirer « Entretien de 30 minutes offert » de la prestation « Coaching entreprise » (déjà noté plus bas).
 
+## Modifications des 3 et 4 décembre 2026 (suite)
+
+- **Menu** : Accueil, Préparation mentale, Ateliers, Entreprises, Formations, Audios, puis Tarifs, À propos, Blog. Dans les aperçus, la rubrique de la page affichée est soulignée.
+- **Ateliers pour étudiants** : nouvelle page `/ateliers-etudiants` (8 thèmes, 2 h, 6 à 10 personnes, 30 €), reliée depuis Ateliers, Tarifs, Préparation mentale, l'accueil et le pied de page, avec « ← Retour à la page Ateliers ». Phrase : « … en toute autonomie pour réviser, comme pour le jour de l'examen. »
+- **Noms** : « Ateliers pour parents » partout (comme sportifs et étudiants). Nombre de thèmes en chiffres (7, 8, 4, 10).
+- **Page Ateliers** : ordre sportifs, parents, étudiants, chez vous, créativité ; « Ateliers en entreprise » retiré.
+- **Accueil** : but de chaque atelier expliqué (sportifs, étudiants, parents « 4 thèmes au choix », chez vous « 10 thèmes au choix ») ; Formations : « Préparation mentale, créativité et communication, management et PNL, gestion du stress. Pour les entreprises et les écoles post-bac. » ; portrait plus petit, nom et fonction sur une ligne (« Sabine Djaouane, préparatrice mentale et coach », sans Avignon), titre et « Ce que je propose » remontés.
+- **Préparation mentale** : ateliers parents et chez vous présentés par leur nombre de thèmes puis leur but ; « Pour qui ? » et « Profil de performance » remontés.
+- **Ateliers pour sportifs** : détail du premier atelier retiré ; photo en face du titre.
+- **Tarifs** : photo d'une pousse dans un pot de pièces en face du titre (`tarifs-pieces.jpg`) ; photo de chaque rubrique reprise dans sa section ; titres de rubrique sur une ligne, au-dessus de la photo et des prix ; prix des audios centrés face à la photo ; ligne « Ateliers de préparation mentale pour étudiants » ajoutée.
+- **Entreprises** : titre « Entretiens professionnels, coaching et formations pour votre entreprise » ; section Tarifs retirée (prix uniquement sur la page Tarifs).
+- **Formations** : titre « Formation créativité & communication » ; « Suivant vos besoins » : le management et la PNL, la préparation mentale, la gestion de stress.
+- **À propos** : « Je suis formatrice en créativité et communication, management et PNL. » ; photo de la gardienne (noir et blanc) ajoutée à côté de celle avec l'entraîneur.
+- **Audios** : étapes 1 à 4 centrées face à la photo (ordinateur).
+- **Mise en page** : espaces entre les sections et en haut des pages réduits sur tout le site ; pas de double espace avant le bloc Contact (version chaleureuse).
+- **Contrat** (en ligne, Word et PDF) : tarif plein étendu aux sportifs d'un club non partenaire. Nouveaux fichiers Drive : Word 1O12JlYY6GdJC-RtyMgp2mmXlo4-RuxU1, PDF 15OTEqJtf4_iUiNH1WZNM6ZmMrRS9wzRq (anciennes versions à la corbeille).
+
 ## Reste à faire
 
 - Wix Bookings, prestation « Préparation mentale collective étudiants » : retirer les horaires (mardi et jeudi 9h30-12h, déroulé heure par heure) ; durée 2 h au lieu de 2 h 30 (sous-titre et première phrase) ; garder la liste « Durant ces différents ateliers vous apprendrez… ». Déjà fait dans la copie locale du site.
@@ -92,7 +109,6 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Dans Wix Bookings : mettre les nouveaux prix ; créer l'atelier parents (4 thèmes) et les ateliers sportifs (30 €) ; corriger ou supprimer la prestation « coaching-entreprise » qui annonce un entretien de 30 min offert.
 - Accroche de la page Préparation mentale : à choisir. Proposition recommandée : « À compétence égale, la différence se fait par le mental. La préparation mentale développe vos ressources pour performer avec régularité : dans votre métier, votre sport ou vos études, au quotidien comme lors des échéances importantes. »
 - Atelier parents : valider les points rédigés par Claude pour chaque thème.
-- Page Atelier parents : le bouton du haut est « Réserver mon entretien offert » ; le remplacer par « Réserver un atelier » ?
 - Bouton « Prendre rendez-vous » du menu : identique sur les pages entreprises, à changer ?
 - Blog : nouvel article « Partiels de janvier : 5 outils de préparation mentale pour arriver serein le jour J » (27/11/2026), ajouté à la copie locale du blog. Une fois le site relié à Wix, le publier aussi dans Wix Blog (sinon il n'apparaîtra pas), avec une image de couverture. Corriger aussi dans Wix les anciens liens vers coaching-epsilon.net, et retirer « 2022 » du titre « C'est bientôt l'heure du bilan… ».
 - Entretien de parcours professionnel : ajouter le texte de loi exact avec son lien officiel (Légifrance, article L6315-1 du Code du travail, ou Service-Public). Légifrance bloque les accès automatiques : Sabine doit fournir le lien (et l'extrait à citer).
