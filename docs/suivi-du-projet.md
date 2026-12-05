@@ -32,7 +32,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Nouveaux tarifs appliqués dès maintenant (plus de mention du 1er janvier 2027) :
   - séances : 40 € les 30 min / 70 € l'heure (étudiant, sportif d'un club partenaire) ; 50 € / 90 € (salarié) ;
   - Profil de performance : 210 € / 270 €, restitution comprise ;
-  - entreprises : coaching individuel dès 200 € l'heure, équipe dès 1 100 € la demi-journée / 2 000 € la journée, le reste sur devis.
+  - entreprises : coaching individuel dès 140 € l'heure, équipe dès 500 € la demi-journée / 900 € la journée, le reste sur devis.
 - Page **Tarifs** (`/tarifs`) qui récapitule toutes les offres. Un prix modifié doit l'être sur cette page ET sur la page de l'offre.
 - Pages entreprises : pas d'entretien offert, bouton « Demander un devis » (e-mail).
 - Ateliers pour sportifs : 2 h, 6 à 10 personnes, 30 € par personne, 7 thèmes.
