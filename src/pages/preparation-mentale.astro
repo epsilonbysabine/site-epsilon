@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import GoogleReviews from '../components/GoogleReviews.astro';
 import PageHead from '../components/PageHead.astro';
 import { visiblePages } from '../config/site';
 const themes = ['Performance', 'Confiance en soi', 'Estime de soi', 'Motivation', 'Adaptabilité', 'Combativité', 'Réactivité', 'Activation', 'Concentration', "Fixation d'objectif", "Cohésion d'équipe"];
@@ -93,7 +94,9 @@ const themes = ['Performance', 'Confiance en soi', 'Estime de soi', 'Motivation'
     </div>
   </section>
 
-  <section class="section">
+  <GoogleReviews title="Ce qu'en disent les sportifs et leurs parents" />
+
+  <section class="section tight-top">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">En groupe</p>

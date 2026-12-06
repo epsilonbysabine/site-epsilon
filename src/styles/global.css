@@ -586,3 +586,8 @@ main .dark p a:not(.btn), main .dark li a:not(.btn) { color: var(--on-dark); tex
 /* À propos : deux photos de hockey côte à côte */
 .photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; max-width: 34rem; margin-block: 0.5rem 1rem; }
 .photo-pair img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-sm); }
+
+/* Avis Google */
+.stars { color: #f2b400; letter-spacing: 0.1em; font-style: normal; font-family: var(--font-body, inherit); }
+.quote p.stars { font-size: 1rem; margin: 0; }
+.google-score { margin-top: 0.5rem; font-weight: 600; color: var(--ink-soft); }

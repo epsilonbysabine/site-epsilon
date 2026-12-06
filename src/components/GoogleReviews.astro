@@ -1,0 +1,24 @@
+---
+import { googleReviews, googleReviewsUrl } from '../data/testimonials';
+interface Props { eyebrow?: string; title?: string; tint?: boolean }
+const { eyebrow = 'Avis Google', title = 'Ils en parlent sur Google', tint = false } = Astro.props;
+---
+<section class={tint ? 'section section-tint' : 'section'} id="avis-google">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{eyebrow}</p>
+      <h2>{title}</h2>
+      <p class="google-score"><span class="stars" aria-hidden="true">★★★★★</span> 5/5 sur Google</p>
+    </div>
+    <div class="quotes">
+      {googleReviews.map((r) => (
+        <blockquote class="quote glass">
+          <p class="stars" aria-label="5 étoiles sur 5">★★★★★</p>
+          {r.paragraphs.map((p) => <p>« {p} »</p>)}
+          <cite>{r.initials}, {r.context} · avis Google, {r.date}</cite>
+        </blockquote>
+      ))}
+    </div>
+    <p style="margin-top: 1rem"><a class="text-link" href={googleReviewsUrl} rel="noopener" target="_blank">Voir les avis sur Google</a></p>
+  </div>
+</section>

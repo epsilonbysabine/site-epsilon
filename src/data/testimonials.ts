@@ -94,6 +94,53 @@ export const testimonials: Testimonial[] = [
   },
 ];
 
+/** Avis Google (fiche « EPSILON BY SABINE - Coach en entreprise et préparation mentale »), 5/5.
+ *  Noms réduits aux initiales à la demande de Sabine ; fautes de frappe corrigées. */
+export const googleReviewsUrl =
+  'https://www.google.com/search?q=EPSILON+BY+SABINE+Coach+en+entreprise+et+pr%C3%A9paration+mentale+Avignon+avis';
+
+export interface GoogleReview {
+  initials: string;
+  context: string;
+  date: string;
+  paragraphs: string[];
+}
+
+export const googleReviews: GoogleReview[] = [
+  {
+    initials: 'L. D.',
+    context: 'jeune athlète en kayak slalom',
+    date: 'mai 2023',
+    paragraphs: [
+      "Je suis Sabine depuis maintenant 6 mois. Je suis un jeune athlète en kayak slalom qui n'arrivait pas à performer à cause de son stress au départ. Grâce à l'ensemble des outils qu'elle a pu me confier (souffle, routine…), j'ai réussi à performer, à être boosté au départ tout en restant lucide et à transformer mon stress en force. Au-delà de me sentir motivé au départ, j'ai réussi grâce à des routines que j'ai mises en place à me sentir plus serein dans ma préparation, notamment celle hivernale qui est longue et rude. Cet été, j'ai rendez-vous au championnat de France et j'ai bon espoir d'y performer : sans l'accompagnement qu'elle m'a apporté, je n'aurais jamais pu être aussi performant et surtout y croire. Elle m'a offert l'occasion de m'exprimer et de commencer à réaliser le début d'un rêve.",
+    ],
+  },
+  {
+    initials: 'M. D.',
+    context: "maman d'une jeune sportive",
+    date: 'mars 2024',
+    paragraphs: [
+      "Ma fille avait un gros manque de confiance en elle, cela se ressentait sur sa tenue vestimentaire et son manque de communication. Aujourd'hui elle est plus à l'aise, elle prend plus de goût à s'habiller, elle prend plus part aux discussions. Elle a gagné en confiance en elle et, en ce qui concerne l'avenir, a eu une bonne prise de conscience. Sur le plan sportif, ses performances en compétition sont de mieux en mieux. Je recommande fortement.",
+    ],
+  },
+  {
+    initials: 'L. S.',
+    context: "maman d'une jeune compétitrice",
+    date: 'mars 2024',
+    paragraphs: [
+      "Sabine accompagne ma fille depuis 3 mois de façon régulière et elle s'est libérée dans ses compétitions ! Merci beaucoup, aujourd'hui nous sommes dans le train pour Paris pour les championnats de France !",
+    ],
+  },
+  {
+    initials: 'R. G.',
+    context: "parent d'un judoka en sport-études",
+    date: 'mars 2023',
+    paragraphs: [
+      "R. est suivi par Sabine depuis maintenant 2 ans. Il est en sport-études judo. J'ai pu constater son évolution positive : plus de confiance en lui, moins d'appréhension… Et pas seulement pour le judo. Sabine est très à l'écoute, humaine et toujours disponible, même le week-end. Je la recommande vivement.",
+    ],
+  },
+];
+
 export const clientLogos = [
   { src: '/images/client-4.jpg', alt: 'Moro Prato' },
   { src: '/images/client-2.png', alt: 'IMT Lille Douai' },
