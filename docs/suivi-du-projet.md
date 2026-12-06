@@ -87,7 +87,24 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - **Mise en page** : espaces entre les sections et en haut des pages réduits sur tout le site ; pas de double espace avant le bloc Contact (version chaleureuse).
 - **Contrat** (en ligne, Word et PDF) : tarif plein étendu aux sportifs d'un club non partenaire. Nouveaux fichiers Drive : Word 1O12JlYY6GdJC-RtyMgp2mmXlo4-RuxU1, PDF 15OTEqJtf4_iUiNH1WZNM6ZmMrRS9wzRq (anciennes versions à la corbeille).
 
+## Modifications des 5 et 6 décembre 2026
+
+- **TVA** : toutes les mentions « TVA non applicable » retirées du site (Tarifs, Préparation mentale, Audios, ateliers sportifs, étudiants, parents, chez vous). Elles restent obligatoires sur les factures et dans le contrat (non modifié).
+- **Tarifs entreprises** : coaching individuel à partir de 140 € l'heure ; accompagnement d'équipe à partir de 500 € la demi-journée et 900 € la journée.
+- **Ateliers chez vous** : lien rapide « Offert à l'hôte » retiré (l'information sur l'hôte reste dans la page).
+- **Audit face à la concurrence** (Avignon) : concurrents repérés (Optisport, Fabien Botella, Perrine Marly, Youri Martel, Coach For You, MU Formation, profils Superprof et Malt). Points forts : double compétence sport et entreprise, diplôme, tarifs clairs et au milieu du marché, offres originales (parents, étudiants, chez vous, audios). Points faibles restants : site pas encore en ligne, peu d'avis Google (4-5 contre 27 pour Coach For You), blog peu fourni, annuaires avec l'ancien nom (coach-de-sport.com), clubs partenaires absents, offre très large.
+- **Visio** : « Séances à Avignon ou en visio, où que vous soyez » sur l'accueil et sous les tarifs de Préparation mentale (formule « à Avignon » faute de savoir s'il y a un cabinet).
+- **Ancien nom** : « Epsilon Coaching » remplacé par « Epsilon by Sabine » dans les titres et descriptions Google (Formations, Blog, Entreprises, Entretien professionnel, Préparation mentale, À propos) et le pied de page ; coquilles de la page Partenaires corrigées.
+- **Avis Google** (initiales seulement, fautes de frappe corrigées) : L. D. (kayak slalom, mai 2023), M. D. (maman d'une jeune sportive, mars 2024), L. S. (maman d'une compétitrice, mars 2024), R. G. (parent d'un judoka en sport-études, mars 2023 ; prénom de l'enfant remplacé par « R. »). Section « Ce qu'en disent les sportifs et leurs parents » sur Préparation mentale, en bas de la page Avis clients, et extraits sur l'accueil (L. D., M. D., Moro Prato). Données dans `src/data/testimonials.ts` (`googleReviews`), composant `GoogleReviews.astro`.
+- **Messages de demande d'avis** (SMS vous/tu, e-mail particuliers, e-mail entreprises, conseils) : Google Drive › « Epsilon by Sabine » › « Avis Google » › « Messages de demande d'avis Google » (Docs 1GLwWXjWeRql3SDjcnS8Fj8uNdD6IECdyidKGWmm1gDc).
+
 ## Reste à faire
+
+- Lien de la fiche Google (bouton « Partager ») à fournir pour remplacer le lien de recherche « Voir les avis sur Google ».
+- Demander des avis Google (objectif 15 dans l'année) ; envoyer les nouveaux en capture pour les ajouter au site.
+- Clubs partenaires : noms et logos à fournir pour la page Préparation mentale.
+- Annuaires (coach-de-sport.com, Superprof, Malt…) : remplacer « Epsilon Coaching » et l'ancien site par « Epsilon by Sabine » et le nouveau site.
+- Wix Bookings : mettre les nouveaux tarifs entreprises (140 €/h, 500 € la demi-journée, 900 € la journée).
 
 - Wix Bookings, prestation « Préparation mentale collective étudiants » : retirer les horaires (mardi et jeudi 9h30-12h, déroulé heure par heure) ; durée 2 h au lieu de 2 h 30 (sous-titre et première phrase) ; garder la liste « Durant ces différents ateliers vous apprendrez… ». Déjà fait dans la copie locale du site.
 
