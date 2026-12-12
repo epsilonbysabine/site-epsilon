@@ -98,7 +98,24 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - **Avis Google** (initiales seulement, fautes de frappe corrigées) : L. D. (kayak slalom, mai 2023), M. D. (maman d'une jeune sportive, mars 2024), L. S. (maman d'une compétitrice, mars 2024), R. G. (parent d'un judoka en sport-études, mars 2023 ; prénom de l'enfant remplacé par « R. »). Section « Ce qu'en disent les sportifs et leurs parents » sur Préparation mentale, en bas de la page Avis clients, et extraits sur l'accueil (L. D., M. D., Moro Prato). Données dans `src/data/testimonials.ts` (`googleReviews`), composant `GoogleReviews.astro`.
 - **Messages de demande d'avis** (SMS vous/tu, e-mail particuliers, e-mail entreprises, conseils) : Google Drive › « Epsilon by Sabine » › « Avis Google » › « Messages de demande d'avis Google » (Docs 1GLwWXjWeRql3SDjcnS8Fj8uNdD6IECdyidKGWmm1gDc).
 
+## Mise en ligne du 12 décembre 2026
+
+- **Site en ligne sur https://epsilonbysabine.com** (version chaleureuse), hébergé par Netlify (offre gratuite, équipe « Sabine Djaouane's team », projet `site-epsilon`, adresse de secours site-epsilon.netlify.app). Netlify publie automatiquement chaque envoi sur la branche `claude/epsilon-wix-headless-bsnt7h`.
+- Réglages Netlify : configuration manuelle (branche ci-dessus, `npm run build`, dossier `dist`) ; visibilité du projet passée en **Public** (Gérer › Who can see it › Customize › Public) ; HTTPS actif (Let's Encrypt, renouvellement automatique) et « Always use a secure connection » activé. Badge « Powered by Netlify » affiché (offre gratuite).
+- DNS chez Wix (Domaines › Gérer les enregistrements DNS) : une seule ligne A `epsilonbysabine.com → 75.2.60.5` (les 3 lignes Wix 185.230.63.x supprimées) ; CNAME `www → site-epsilon.netlify.app` ; TXT `google-site-verification=…` pour Search Console. Aucun MX (pas d'e-mail sur le domaine).
+- Adresse officielle du site : `https://epsilonbysabine.com` (sans www) dans `astro.config.mjs`.
+- Google Search Console : propriété « Domaine » epsilonbysabine.com validée ; sitemap `https://epsilonbysabine.com/sitemap-index.xml` envoyé (« Impossible de récupérer » au premier essai, à revérifier) ; indexation demandée pour l'accueil et les pages principales. L'ancien sitemap Wix (`/sitemap.xml`) redirige vers le nouveau (`public/_redirects`).
+- Ajouts techniques : plan du site (`@astrojs/sitemap`, pages masquées exclues), `robots.txt`, icônes (favicon PNG/ICO, icône iPhone) ; bouton « remonter » placé au-dessus du badge Netlify ; page Réservation avec les 7 prestations à jour (`src/data/services-snapshot.json`).
+- Site **non relié à Wix** pour l'instant : blog et prestations viennent de la copie locale ; le bouton « Réserver » affiche le téléphone.
+- Bandeaux LinkedIn créés (Drive › « Epsilon by Sabine ») : photo d'atelier au dojo, et gardienne de hockey (recommandé).
+
 ## Reste à faire
+
+- Vérifier dans Search Console que le sitemap passe en « Opération effectuée » et que l'icône Epsilon remplace l'ancienne icône Wix.
+- Netlify : ajouter www.epsilonbysabine.com dans « Other addresses » si ce n'est pas fait.
+- Passer le dépôt GitHub en privé.
+- Fiche Google et LinkedIn : lien epsilonbysabine.com, bandeau LinkedIn.
+- Relier Wix (identifiant client OAuth dans Netlify › Keys and secrets › `PUBLIC_WIX_CLIENT_ID`) seulement après avoir créé dans Wix Bookings les 7 prestations de la page Réservation et mis à jour Wix Blog.
 
 - Lien de la fiche Google (bouton « Partager ») à fournir pour remplacer le lien de recherche « Voir les avis sur Google ».
 - Demander des avis Google (objectif 15 dans l'année) ; envoyer les nouveaux en capture pour les ajouter au site.
