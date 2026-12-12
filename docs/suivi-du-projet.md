@@ -96,7 +96,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - **Visio** : « Séances à Avignon ou en visio, où que vous soyez » sur l'accueil et sous les tarifs de Préparation mentale (formule « à Avignon » faute de savoir s'il y a un cabinet).
 - **Ancien nom** : « Epsilon Coaching » remplacé par « Epsilon by Sabine » dans les titres et descriptions Google (Formations, Blog, Entreprises, Entretien professionnel, Préparation mentale, À propos) et le pied de page ; coquilles de la page Partenaires corrigées.
 - **Avis Google** (initiales seulement, fautes de frappe corrigées) : L. D. (kayak slalom, mai 2023), M. D. (maman d'une jeune sportive, mars 2024), L. S. (maman d'une compétitrice, mars 2024), R. G. (parent d'un judoka en sport-études, mars 2023 ; prénom de l'enfant remplacé par « R. »). Section « Ce qu'en disent les sportifs et leurs parents » sur Préparation mentale, en bas de la page Avis clients, et extraits sur l'accueil (L. D., M. D., Moro Prato). Données dans `src/data/testimonials.ts` (`googleReviews`), composant `GoogleReviews.astro`.
-- **Messages de demande d'avis** (SMS vous/tu, e-mail particuliers, e-mail entreprises, conseils) : Google Drive › « Epsilon by Sabine » › « Avis Google » › « Messages de demande d'avis Google » (Docs 1GLwWXjWeRql3SDjcnS8Fj8uNdD6IECdyidKGWmm1gDc).
+- **Messages de demande d'avis** (SMS vous/tu, e-mail particuliers, e-mail entreprises, conseils) : Google Drive › « Epsilon by Sabine » › « Avis Google » › « Messages de demande d'avis Google » (Docs 16GSJr1qUKEycXrL-7eStdZjdU9vW--eoYImPBzW1EEI ; lien d'avis https://g.page/r/CagvHH3YgukjEBM/review).
 
 ## Mise en ligne du 12 décembre 2026
 
@@ -117,7 +117,6 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Fiche Google et LinkedIn : lien epsilonbysabine.com, bandeau LinkedIn.
 - Relier Wix (identifiant client OAuth dans Netlify › Keys and secrets › `PUBLIC_WIX_CLIENT_ID`) seulement après avoir créé dans Wix Bookings les 7 prestations de la page Réservation et mis à jour Wix Blog.
 
-- Lien de la fiche Google (bouton « Partager ») à fournir pour remplacer le lien de recherche « Voir les avis sur Google ».
 - Demander des avis Google (objectif 15 dans l'année) ; envoyer les nouveaux en capture pour les ajouter au site.
 - Clubs partenaires : noms et logos à fournir pour la page Préparation mentale.
 - Annuaires (coach-de-sport.com, Superprof, Malt…) : remplacer « Epsilon Coaching » et l'ancien site par « Epsilon by Sabine » et le nouveau site.
