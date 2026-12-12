@@ -96,8 +96,9 @@ export const testimonials: Testimonial[] = [
 
 /** Avis Google (fiche « EPSILON BY SABINE - Coach en entreprise et préparation mentale »), 5/5.
  *  Noms réduits aux initiales à la demande de Sabine ; fautes de frappe corrigées. */
-export const googleReviewsUrl =
-  'https://www.google.com/search?q=EPSILON+BY+SABINE+Coach+en+entreprise+et+pr%C3%A9paration+mentale+Avignon+avis';
+export const googleReviewsUrl = 'https://g.page/r/CagvHH3YgukjEBM';
+/** Lien direct pour écrire un avis (à mettre dans les messages aux clients). */
+export const googleReviewWriteUrl = 'https://g.page/r/CagvHH3YgukjEBM/review';
 
 export interface GoogleReview {
   initials: string;
