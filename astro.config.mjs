@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 // Site statique : les contenus Wix (blog, prestations) sont lus au moment du build,
 // la réservation et le formulaire de contact appellent Wix depuis le navigateur.
 export default defineConfig({
-  site: 'https://www.epsilonbysabine.com',
+  site: 'https://epsilonbysabine.com',
   trailingSlash: 'ignore',
   redirects: {
     // Anciennes adresses du site Wix
