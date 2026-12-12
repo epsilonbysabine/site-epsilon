@@ -1,10 +1,13 @@
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 // Site statique : les contenus Wix (blog, prestations) sont lus au moment du build,
 // la réservation et le formulaire de contact appellent Wix depuis le navigateur.
 export default defineConfig({
   site: 'https://epsilonbysabine.com',
   trailingSlash: 'ignore',
+  // Plan du site pour Google (sitemap-index.xml) ; pages masquées et 404 exclues.
+  integrations: [sitemap({ filter: (page) => !/\/(404|mespartenaires|ateliers-developpement-personnel)\/?$/.test(page) })],
   redirects: {
     // Anciennes adresses du site Wix
     '/general-8': '/creativite-innovation',
