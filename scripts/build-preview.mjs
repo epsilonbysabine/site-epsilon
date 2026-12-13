@@ -143,7 +143,7 @@ ${footer}
 // Variante : la classe posée sur <html> est reportée sur un conteneur dans l'aperçu.
 const variantClass = (home.match(/<html[^>]*class="([^"]+)"/) ?? [])[1];
 const finalPage = variantClass
-  ? page.replace('<title>Epsilon by Sabine</title>', `<title>${{ 'variant-humain': 'Epsilon, version chaleureuse', 'variant-authentique': 'Epsilon, version épurée' }[variantClass] ?? 'Epsilon by Sabine'}</title>`).replace('<p class="preview-flag">', `<div class="${variantClass}">\n<p class="preview-flag">`) + '\n</div>\n'
+  ? page.replace('<title>Epsilon by Sabine</title>', `<title>${'Epsilon by Sabine'}</title>`).replace('<p class="preview-flag">', `<div class="${variantClass}">\n<p class="preview-flag">`) + '\n</div>\n'
   : page;
 
 if (existsSync(out)) rmSync(out, { recursive: true });

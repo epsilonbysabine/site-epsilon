@@ -1,6 +1,6 @@
 /* Variante « humaine » : fond papier chaud, titres en serif doux, photos arrondies,
    presque aucun cadre — la structure repose sur l'espace et de fins filets.
-   Tout est rangé sous .variant-humain, activé par PUBLIC_VARIANT=humain. */
+   Tout est rangé sous .variant-humain, appliqué à toutes les pages (Base.astro). */
 .variant-humain {
   --ink: #2b2333;
   --ink-soft: #6b6272;

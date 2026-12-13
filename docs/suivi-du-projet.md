@@ -5,11 +5,9 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 ## Où trouver le site
 
 - Code : dépôt `epsilonbysabine/site-epsilon`, branche `claude/epsilon-wix-headless-bsnt7h`
-- Aperçus (liens privés, à partager depuis le bouton de partage de chaque page) :
-  - version d'origine : https://claude.ai/artifact/PDvNt3GVuGUTCtwSwhLdBh
-  - version chaleureuse : https://claude.ai/artifact/HB7ooTsZn21sbkzmAVd6mo
-  - version épurée : https://claude.ai/artifact/T8V6xeMBokCnF7Bu2sKNmm
-- Les trois versions partagent le même contenu ; le choix se fait avec `PUBLIC_VARIANT` (voir le README).
+- Site en ligne : https://epsilonbysabine.com
+- Aperçu (lien privé, à partager depuis le bouton de partage de la page) : https://claude.ai/artifact/HB7ooTsZn21sbkzmAVd6mo
+- Une seule version du site depuis le 13/12/2026 : la version chaleureuse. Les versions d'origine et épurée ont été retirées du code et leurs aperçus supprimés à la demande de Sabine.
 
 ## Décisions prises
 
@@ -146,10 +144,9 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Wix Bookings, prestation « Préparation mentale collective étudiants » : retirer les horaires (mardi et jeudi 9h30-12h, déroulé heure par heure) ; durée 2 h au lieu de 2 h 30 (sous-titre et première phrase) ; garder la liste « Durant ces différents ateliers vous apprendrez… ». Déjà fait dans la copie locale du site.
 
 - Visibilité : un seul site (pas plusieurs). Priorités conseillées : fiche Google Business Profile, avis Google, un article de blog par mois, liens depuis clubs, IMT, annuaires, presse locale, réseaux sociaux. Claude peut rédiger la fiche Google et un message type pour demander des avis.
-- Copie inutile de l'aperçu épuré créée par erreur (https://claude.ai/artifact/Do81C2DL5tXu2N4tCzbsmg) : à supprimer si Sabine le confirme.
 - Photos manquantes : Entretien professionnel (entretien en tête-à-tête) et Ateliers chez vous (atelier dans un salon).
 
-- Habillage choisi : **version chaleureuse** (`PUBLIC_VARIANT=humain`), réglée dans `netlify.toml`.
+- Habillage : **version chaleureuse**, seule version du site (`src/styles/humain.css`).
 - **Mise en ligne (prévue par Sabine, à midi)** :
   1. Netlify : netlify.com > Sign up > Continuer avec GitHub > Add new site > Import an existing project > GitHub > dépôt `site-epsilon`, branche `claude/epsilon-wix-headless-bsnt7h` > Deploy (le reste est réglé par `netlify.toml`). Vérifier sur l'adresse provisoire `….netlify.app` et l'envoyer à Claude pour contrôle.
   2. Wix : Paramètres > Paramètres Headless > Créer une application OAuth > copier l'identifiant client ; dans Netlify, Site configuration > Environment variables > `PUBLIC_WIX_CLIENT_ID`, puis relancer un déploiement. Sans lui, la réservation en ligne ne marche pas.

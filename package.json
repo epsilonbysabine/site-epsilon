@@ -9,11 +9,7 @@
     "preview": "astro preview",
     "preview:single": "node scripts/build-preview.mjs",
     "test:wix": "node scripts/wix-mock/test.mjs",
-    "check": "astro check",
-    "build:humain": "PUBLIC_VARIANT=humain astro build --outDir dist-humain",
-    "preview:humain": "node scripts/build-preview.mjs dist-humain dist-preview-humain",
-    "build:authentique": "PUBLIC_VARIANT=authentique astro build --outDir dist-authentique",
-    "preview:authentique": "node scripts/build-preview.mjs dist-authentique dist-preview-authentique"
+    "check": "astro check"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
