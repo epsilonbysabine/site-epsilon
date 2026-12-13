@@ -128,7 +128,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
   5. Ateliers pour sportifs (2 h, 30 €), 6. Ateliers pour étudiants (2 h, 30 €), 7. Ateliers pour parents (1 h 30, 25 €) : sur demande, réservation en ligne désactivée (pas encore de dates) ;
   8. Coaching entreprise : sur devis, réservation en ligne désactivée.
   Wix n'accepte qu'un seul choix par prestation (durée ou profil), d'où deux prestations de séance. Le client choisit « Étudiant, sportif d'un club partenaire » ou « Salarié, indépendant, dirigeant, sportif d'un club non partenaire ». Les anciennes prestations « COACHING ENTREPRISE » (200 €) et « PRÉPARATION MENTALE COLLECTIVE SPORTIFS » (40 €, patinoire) ont été supprimées. Toutes les prestations proposent Avignon, Drôme et visio ; paiement en ligne ou sur place.
-- La copie locale de la page Réservation (`services-snapshot.json`) a encore 7 prestations et dit « à Avignon ou en visio » : à aligner si Sabine veut mentionner la Drôme sur le site.
+- Drôme ajoutée sur le site le 13/12/2026 (accueil, Préparation mentale, page Réservation) ; la copie locale de la page Réservation reprend les 8 prestations Wix.
 
 ## Reste à faire
 
