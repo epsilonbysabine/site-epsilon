@@ -19,6 +19,8 @@ export interface BlogPost {
 }
 
 export interface BookingService {
+  id?: string;
+  bookable?: boolean;
   slug: string;
   name: string;
   tagLine: string;
@@ -90,13 +92,18 @@ export async function getServices(): Promise<BookingService[]> {
     const { items } = await client().services.queryServices().find();
     const visible = items.filter((s: any) => !s.hidden);
     if (!visible.length) return servicesSnapshot as BookingService[];
-    return visible.map((s: any) => ({
-      slug: s.mainSlug?.name ?? s._id,
-      name: s.name ?? '',
-      tagLine: s.tagLine ?? '',
-      description: s.description ?? '',
-      image: imageUrl(s.media?.mainMedia?.image ?? s.media?.coverMedia?.image, 900, 600),
-    }));
+    // Même ordre que dans Wix (sortOrder). Pas de photo : toutes les cartes restent homogènes.
+    return [...visible]
+      .sort((a: any, b: any) => (a.sortOrder ?? 99) - (b.sortOrder ?? 99))
+      .map((s: any) => ({
+        id: s._id,
+        bookable: s.onlineBooking?.enabled !== false,
+        slug: s.mainSlug?.name ?? s._id,
+        name: s.name ?? '',
+        tagLine: s.tagLine ?? '',
+        description: s.description ?? '',
+        image: null,
+      }));
   } catch (error) {
     console.warn('[wix] Prestations indisponibles, utilisation de la copie locale :', (error as Error).message);
     return servicesSnapshot as BookingService[];

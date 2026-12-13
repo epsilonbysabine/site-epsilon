@@ -128,6 +128,14 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
   Wix n'accepte qu'un seul choix par prestation (durée ou profil), d'où deux prestations de séance. Le client choisit « Étudiant, sportif d'un club partenaire » ou « Salarié, indépendant, dirigeant, sportif d'un club non partenaire ». Les anciennes prestations « COACHING ENTREPRISE » (200 €) et « PRÉPARATION MENTALE COLLECTIVE SPORTIFS » (40 €, patinoire) ont été supprimées. Toutes les prestations proposent Avignon, Drôme et visio ; paiement en ligne ou sur place.
 - Drôme ajoutée sur le site le 13/12/2026 (accueil, Préparation mentale, page Réservation) ; la copie locale de la page Réservation reprend les 8 prestations Wix.
 
+## Liaison du site à Wix (13 décembre 2026)
+
+- Client Headless créé par Sabine dans Wix (Paramètres › Paramètres de Headless › Créer un nouveau client). ID client : `b9e184a6-d7d0-4a4c-8f2e-48b66c6fe614` (public, pas secret).
+- Testé par Claude avec cet ID : le blog (6 articles) et les 8 prestations viennent bien de Wix.
+- Code corrigé : prestations dans l'ordre de Wix, sans photo (cartes homogènes) ; bouton « Réserver » transmis à Wix avec l'identifiant de la prestation (sans lui, Wix refusait) ; « Me contacter » pour les ateliers et le coaching entreprise (pas de réservation en ligne).
+- **Bloquant avant de mettre l'ID client dans Netlify** : Wix envoie les clients vers ses pages de réservation sur www.epsilonbysabine.com, qui affiche maintenant le site Netlify. Il faut changer le « Domaine des pages Wix » (Paramètres de Headless › Gérer les URL › Gérer le domaine) vers une adresse servie par Wix, par exemple un sous-domaine `reservation.epsilonbysabine.com`.
+- Ensuite : Netlify › Project configuration › Environment variables › `PUBLIC_WIX_CLIENT_ID`, puis relancer un déploiement. Le site étant construit à l'avance, un nouvel article publié dans Wix n'apparaît qu'après un nouveau déploiement.
+
 ## Reste à faire
 
 - Vérifier dans Search Console que le sitemap passe en « Opération effectuée » et que l'icône Epsilon remplace l'ancienne icône Wix.

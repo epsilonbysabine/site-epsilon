@@ -1,5 +1,7 @@
 [
   {
+    "id": "7442516e-41db-462e-a3ff-69e5da6f3ce8",
+    "bookable": true,
     "slug": "entretien-offert",
     "name": "Premier entretien offert",
     "tagLine": "30 minutes · offert",
@@ -7,6 +9,8 @@
     "image": null
   },
   {
+    "id": "ca72c491-4dab-4f1a-989e-d0f16797dfed",
+    "bookable": true,
     "slug": "profil-de-performance",
     "name": "Profil de performance",
     "tagLine": "210 € ou 270 €",
@@ -14,6 +18,8 @@
     "image": null
   },
   {
+    "id": "b378c4c3-1eae-46c4-b833-3727a4fe2c3c",
+    "bookable": true,
     "slug": "seance-preparation-mentale-30-min",
     "name": "Séance de préparation mentale (30 min)",
     "tagLine": "30 min · 40 € ou 50 €",
@@ -21,6 +27,8 @@
     "image": null
   },
   {
+    "id": "c333a3ef-e920-4070-b67d-98a203705702",
+    "bookable": true,
     "slug": "seance-preparation-mentale-1-h",
     "name": "Séance de préparation mentale (1 h)",
     "tagLine": "1 h · 70 € ou 90 €",
@@ -28,6 +36,8 @@
     "image": null
   },
   {
+    "id": "2782f5f3-609f-4e54-96fe-3a0776ce02ff",
+    "bookable": false,
     "slug": "preparation-mentale-collective-sportifs",
     "name": "Ateliers de préparation mentale pour sportifs",
     "tagLine": "2 h · 30 € par personne",
@@ -35,6 +45,8 @@
     "image": null
   },
   {
+    "id": "4d171a39-b586-4c46-8f0a-d6c7a332fd3d",
+    "bookable": false,
     "slug": "preparation-mentale-collective-etudiants",
     "name": "Ateliers de préparation mentale pour étudiants",
     "tagLine": "2 h · 30 € par personne",
@@ -42,6 +54,8 @@
     "image": null
   },
   {
+    "id": "344f9689-fdd6-467e-8e42-c879cd59f7fc",
+    "bookable": false,
     "slug": "ateliers-parents",
     "name": "Ateliers pour parents de compétiteurs",
     "tagLine": "1 h 30 · 25 € par personne",
@@ -49,6 +63,8 @@
     "image": null
   },
   {
+    "id": "297e5549-649e-47fb-a6a1-3c0822afc8b5",
+    "bookable": false,
     "slug": "coaching-entreprise",
     "name": "Coaching entreprise",
     "tagLine": "Sur devis",

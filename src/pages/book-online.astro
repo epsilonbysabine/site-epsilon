@@ -5,6 +5,9 @@ import { getServices } from '../lib/wix';
 import { site } from '../config/site';
 const services = await getServices();
 const clientId = import.meta.env.PUBLIC_WIX_CLIENT_ID;
+// Prestations sans réservation en ligne (ateliers sur demande, coaching sur devis) : lien vers la page qui en parle.
+const contactHref = (name: string) =>
+  /parent/i.test(name) ? '/atelier-parents#contact' : /entreprise/i.test(name) ? '/coach-entreprise#contact' : '/ateliers#contact';
 ---
 <Base title="Réservation en ligne | Epsilon" description="Réservez en ligne une séance ou un atelier avec Sabine Djaouane. Pour la préparation mentale, le premier entretien de 30 minutes est offert." contact={false}>
   <PageHead
@@ -34,7 +37,9 @@ const clientId = import.meta.env.PUBLIC_WIX_CLIENT_ID;
                 );
               })}
             </div>
-            <button class="btn btn-primary" type="button" data-book data-client-id={clientId}>Réserver</button>
+            {service.bookable === false
+              ? <a class="btn btn-primary" href={contactHref(service.name)}>Me contacter</a>
+              : <button class="btn btn-primary" type="button" data-book data-client-id={clientId} data-service-id={service.id}>Réserver</button>}
           </article>
         ))}
       </div>
@@ -58,7 +63,8 @@ const clientId = import.meta.env.PUBLIC_WIX_CLIENT_ID;
   document.querySelectorAll<HTMLButtonElement>('[data-book]').forEach((button) => {
     button.addEventListener('click', async () => {
       const clientId = button.dataset.clientId;
-      if (!clientId) {
+      const serviceId = button.dataset.serviceId;
+      if (!clientId || !serviceId) {
         status.textContent = phoneMessage;
         return;
       }
@@ -67,7 +73,7 @@ const clientId = import.meta.env.PUBLIC_WIX_CLIENT_ID;
       try {
         const wix = createClient({ modules: { redirects }, auth: OAuthStrategy({ clientId }) });
         const { redirectSession } = await wix.redirects.createRedirectSession({
-          bookingsBook: {},
+          bookingsBook: { resourceId: serviceId },
           callbacks: { postFlowUrl: window.location.origin },
         });
         window.location.href = redirectSession!.fullUrl!;
