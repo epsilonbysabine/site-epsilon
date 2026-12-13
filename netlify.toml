@@ -1,9 +1,12 @@
 # Mise en ligne sur Netlify (version chaleureuse, seule version du site).
 # L'identifiant client Wix (PUBLIC_WIX_CLIENT_ID) se saisit dans Netlify :
-# Site configuration > Environment variables.
+# Project configuration > Environment variables.
 [build]
   command = "npm run build"
   publish = "dist"
+  # Pas de nouvelle publication quand seuls les documents de suivi changent (docs/, README) :
+  # chaque publication consomme des crédits du forfait gratuit.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- src public scripts astro.config.mjs package.json package-lock.json netlify.toml"
 
 [build.environment]
   NODE_VERSION = "22"
