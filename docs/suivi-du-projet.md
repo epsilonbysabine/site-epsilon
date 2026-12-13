@@ -141,7 +141,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 ## Formulaire de contact (13 décembre 2026)
 
 - Le bloc Contact (en bas de la plupart des pages, cible des boutons « Me contacter ») contient un formulaire : nom, e-mail, téléphone (facultatif), message. Il passe par **Netlify Forms** (plus besoin de formulaire Wix ; `@wix/forms` retiré). La page d'où vient le message est jointe. Anti-spam : champ piège invisible. Page `/merci` si le JavaScript est désactivé.
-- À faire par Sabine dans Netlify, **avant** la prochaine publication : Gérer › Forms › activer la détection des formulaires (« Enable form detection »). Après la publication : ajouter une notification par e-mail sur le formulaire « contact » vers epsilonbysabine@gmail.com.
+- Détection des formulaires activée par Sabine dans Netlify (Gérer › Forms › « Turn on form detection ») le 13/12/2026. Reste, après la prochaine publication : ajouter une notification par e-mail sur le formulaire « contact » vers epsilonbysabine@gmail.com.
 - Bouton « Copier l'adresse » à côté de l'e-mail, e-mail aussi dans le bas de page.
 
 ## Reste à faire
