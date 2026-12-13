@@ -109,13 +109,22 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Site **non relié à Wix** pour l'instant : blog et prestations viennent de la copie locale ; le bouton « Réserver » affiche le téléphone.
 - Bandeaux LinkedIn créés (Drive › « Epsilon by Sabine ») : photo d'atelier au dojo, et gardienne de hockey (recommandé).
 
+## Connexion à Wix par clé API (13 décembre 2026)
+
+- Clé API Wix « Claude site Epsilon » créée par Sabine (site « monsite » uniquement, droits Wix Blog et Wix Bookings). Elle est enregistrée de façon sécurisée dans l'environnement cloud de Claude (jamais dans la conversation ni dans le dépôt).
+- Wix Blog mis à jour par Claude :
+  - article « Partiels de janvier : 5 outils de préparation mentale pour arriver serein le jour J » publié, avec la même adresse que sur le site (`partiels-de-janvier-5-outils-de-preparation-mentale`) et « Profil de performance » ; pas encore d'image de couverture ;
+  - « 2022 » retiré du titre « C'est bientôt l'heure du bilan… » ;
+  - anciens liens coaching-epsilon.net remplacés par epsilonbysabine.com (articles Gestion du stress, Mission de l'employeur, Réunions d'entreprise) ; ancienne adresse mail remplacée par epsilonbysabine@gmail.com.
+- Wix Bookings contient encore les 5 anciennes prestations (Coaching entreprise 200 €, Ateliers étudiants 30 €, Entretien découverte gratuit, Préparation mentale collective sportifs 40 €, Préparation mentale individuelle 60 €). À mettre à jour avec les 7 prestations du site, après les choix de Sabine (horaires, paiement, lieu ou visio).
+
 ## Reste à faire
 
 - Vérifier dans Search Console que le sitemap passe en « Opération effectuée » et que l'icône Epsilon remplace l'ancienne icône Wix.
 - Netlify : ajouter www.epsilonbysabine.com dans « Other addresses » si ce n'est pas fait.
 - Passer le dépôt GitHub en privé.
 - Fiche Google et LinkedIn : lien epsilonbysabine.com, bandeau LinkedIn.
-- Relier Wix (identifiant client OAuth dans Netlify › Keys and secrets › `PUBLIC_WIX_CLIENT_ID`) seulement après avoir créé dans Wix Bookings les 7 prestations de la page Réservation et mis à jour Wix Blog.
+- Relier Wix (identifiant client OAuth dans Netlify › Keys and secrets › `PUBLIC_WIX_CLIENT_ID`) seulement après avoir créé dans Wix Bookings les 7 prestations de la page Réservation et mis à jour Wix Blog (blog fait le 13/12/2026).
 
 - Demander des avis Google (objectif 15 dans l'année) ; envoyer les nouveaux en capture pour les ajouter au site.
 - Clubs partenaires : noms et logos à fournir pour la page Préparation mentale.
@@ -123,8 +132,6 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Wix Bookings : mettre les nouveaux tarifs entreprises (140 €/h, 500 € la demi-journée, 900 € la journée).
 
 - Wix Bookings, prestation « Préparation mentale collective étudiants » : retirer les horaires (mardi et jeudi 9h30-12h, déroulé heure par heure) ; durée 2 h au lieu de 2 h 30 (sous-titre et première phrase) ; garder la liste « Durant ces différents ateliers vous apprendrez… ». Déjà fait dans la copie locale du site.
-
-- Blog Wix : dans l'article « Partiels de janvier », remplacer « Bilan de vos ressources » par « Profil de performance » (lien `/preparation-mentale#profil`) ; la copie locale du site est déjà corrigée.
 
 - Visibilité : un seul site (pas plusieurs). Priorités conseillées : fiche Google Business Profile, avis Google, un article de blog par mois, liens depuis clubs, IMT, annuaires, presse locale, réseaux sociaux. Claude peut rédiger la fiche Google et un message type pour demander des avis.
 - Copie inutile de l'aperçu épuré créée par erreur (https://claude.ai/artifact/Do81C2DL5tXu2N4tCzbsmg) : à supprimer si Sabine le confirme.
@@ -143,7 +150,6 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Accroche de la page Préparation mentale : à choisir. Proposition recommandée : « À compétence égale, la différence se fait par le mental. La préparation mentale développe vos ressources pour performer avec régularité : dans votre métier, votre sport ou vos études, au quotidien comme lors des échéances importantes. »
 - Atelier parents : valider les points rédigés par Claude pour chaque thème.
 - Bouton « Prendre rendez-vous » du menu : identique sur les pages entreprises, à changer ?
-- Blog : nouvel article « Partiels de janvier : 5 outils de préparation mentale pour arriver serein le jour J » (27/11/2026), ajouté à la copie locale du blog. Une fois le site relié à Wix, le publier aussi dans Wix Blog (sinon il n'apparaîtra pas), avec une image de couverture. Corriger aussi dans Wix les anciens liens vers coaching-epsilon.net, et retirer « 2022 » du titre « C'est bientôt l'heure du bilan… ».
 - Entretien de parcours professionnel : ajouter le texte de loi exact avec son lien officiel (Légifrance, article L6315-1 du Code du travail, ou Service-Public). Légifrance bloque les accès automatiques : Sabine doit fournir le lien (et l'extrait à citer).
 - Article « Partiels de janvier » : choisir une photo libre de droits (Unsplash ou Pexels) et l'envoyer ; la recherche automatique sur Unsplash a été refusée.
 - **Dépôt GitHub public** : le passer en privé (Settings › General › Danger Zone › Change visibility). L'historique contient l'ancienne version de l'autotest.
