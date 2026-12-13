@@ -36,7 +36,10 @@ const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de
         <a class="phone" href={site.phoneHref}>{site.phone}</a>
         <strong>Sabine Djaouane</strong>
         <span>{site.address.join(', ')}</span>
-        <a href={`mailto:${site.email}`}>{site.email}</a>
+        <span class="email-line">
+          <a href={`mailto:${site.email}`} title="Écrire avec votre messagerie">{site.email}</a>
+          <button class="copy-email" type="button" data-copy={site.email}>Copier l'adresse</button>
+        </span>
       </address>
       {showForm && (
         <form class="form" id="contact-form" data-form-id={formId} data-client-id={clientId} data-fields={JSON.stringify(contactForm.fields)}>
@@ -59,6 +62,20 @@ const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de
     </div>
   </div>
 </section>
+<script>
+  // Copier l'adresse : utile quand l'ordinateur n'a pas de messagerie réglée (Gmail dans le navigateur, par exemple).
+  document.querySelectorAll<HTMLButtonElement>('.copy-email').forEach((button) => {
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy ?? '');
+        button.textContent = 'Adresse copiée';
+      } catch {
+        button.textContent = button.dataset.copy ?? '';
+      }
+      setTimeout(() => (button.textContent = "Copier l'adresse"), 2500);
+    });
+  });
+</script>
 {showForm && (
   <script>
     import { createClient, OAuthStrategy } from '@wix/sdk';

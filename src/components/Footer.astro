@@ -14,7 +14,8 @@ const groups = sitemap;
         <p>{site.tagline}</p>
         <p>
           Appelez votre coach<br />
-          <a href={site.phoneHref}>{site.phone}</a>
+          <a href={site.phoneHref}>{site.phone}</a><br />
+          <a href={`mailto:${site.email}`}>{site.email}</a>
         </p>
       </div>
       {groups.map((group) => (
