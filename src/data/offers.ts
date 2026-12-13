@@ -24,7 +24,7 @@ export const offerGroups: OfferGroup[] = [
     imageAlt: 'Atelier de préparation mentale avec des sportifs',
     items: [
       { title: 'Séances de préparation mentale', text: 'Un accompagnement sur mesure, qui commence par le Profil de performance, pour développer votre mental et performer au quotidien.', href: '/preparation-mentale#seances' },
-      { title: 'Audios de préparation mentale', text: '12 thèmes en 3 niveaux, avec ou sans suivi. Disponibles courant janvier 2027.', href: '/audios' },
+      { title: 'Audios de préparation mentale', text: '12 thèmes en 3 niveaux, avec ou sans suivi. Disponibles au premier trimestre 2027.', href: '/audios' },
       { title: 'Ateliers pour sportifs', text: 'Repartir avec des outils pour mieux gérer son stress et ses émotions, à l’entraînement comme en compétition. 7 thèmes au fil de la saison.', href: '/ateliers-preparation-mentale' },
       { title: 'Ateliers pour étudiants', text: 'Repartir avec des outils pour réviser sereinement et aborder examens et oraux avec confiance. 8 thèmes au fil de l’année.', href: '/ateliers-etudiants' },
       { title: 'Ateliers pour parents', text: 'Mieux comprendre ce que vit votre enfant et trouver votre juste place pour l’accompagner, sans ajouter de pression. 4 thèmes au choix.', href: '/atelier-parents' },

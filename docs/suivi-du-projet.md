@@ -178,7 +178,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 
 ## Audios de préparation mentale (page `/audios`, en ligne sur le site)
 
-Disponibles **courant janvier 2027**. Sabine enregistre elle-même les audios.
+Disponibles **au premier trimestre 2027** (décision du 13/12/2026 ; annonce corrigée sur le site et dans l'article Wix « Partiels de janvier »). Sabine enregistre elle-même les audios.
 
 - 12 thèmes, environ 1 heure chacun, chacun en 3 niveaux (débutant, intermédiaire, confirmé) : Objectifs, Respiration et cohérence cardiaque, Dialogue interne, Imagerie mentale, Posture, Routine de performance, Confiance en soi et estime de soi, Motivation, Gestion des émotions, Concentration et attention, Relaxation, Méditation.
 - Formule **Audios** : test fait seul, pas de séance incluse (sauf besoin) ; peut déboucher sur un accompagnement.
