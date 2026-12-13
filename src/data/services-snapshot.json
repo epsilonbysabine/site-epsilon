@@ -3,7 +3,7 @@
     "slug": "entretien-offert",
     "name": "Premier entretien offert",
     "tagLine": "30 minutes · offert",
-    "description": "Un premier échange de 30 minutes pour faire connaissance, parler de vos objectifs et voir si nous pouvons travailler ensemble. À Avignon ou en visio.",
+    "description": "Un premier échange de 30 minutes pour faire connaissance, parler de vos objectifs et voir si nous pouvons travailler ensemble. À Avignon, dans la Drôme ou en visio.",
     "image": null
   },
   {
@@ -14,38 +14,45 @@
     "image": null
   },
   {
-    "slug": "seance-preparation-mentale",
-    "name": "Séance de préparation mentale",
-    "tagLine": "30 min ou 1 h",
-    "description": "Des séances individuelles personnalisées, à Avignon ou en visio, à partir de votre Profil de performance.\n\n- Étudiant, sportif d'un club partenaire : 40 € les 30 min, 70 € l'heure\n- Salarié, indépendant, dirigeant, sportif d'un club non partenaire : 50 € les 30 min, 90 € l'heure",
+    "slug": "seance-preparation-mentale-30-min",
+    "name": "Séance de préparation mentale (30 min)",
+    "tagLine": "30 min · 40 € ou 50 €",
+    "description": "Une séance individuelle de 30 minutes, à Avignon, dans la Drôme ou en visio, à partir de votre Profil de performance.\n\n- Étudiant, sportif d'un club partenaire : 40 €\n- Salarié, indépendant, dirigeant, sportif d'un club non partenaire : 50 €",
+    "image": null
+  },
+  {
+    "slug": "seance-preparation-mentale-1-h",
+    "name": "Séance de préparation mentale (1 h)",
+    "tagLine": "1 h · 70 € ou 90 €",
+    "description": "Une séance individuelle d'une heure, à Avignon, dans la Drôme ou en visio, à partir de votre Profil de performance.\n\n- Étudiant, sportif d'un club partenaire : 70 €\n- Salarié, indépendant, dirigeant, sportif d'un club non partenaire : 90 €",
     "image": null
   },
   {
     "slug": "preparation-mentale-collective-sportifs",
     "name": "Ateliers de préparation mentale pour sportifs",
     "tagLine": "2 h · 30 € par personne",
-    "description": "Je vous propose des ateliers collectifs, de 6 à 10 personnes, pour vivre une saison plus performante et sereine. 7 thèmes au fil de la saison :\n\n- Fixer ses objectifs pour une saison performante\n- Améliorer sa gestion des émotions\n- Augmenter sa confiance en soi\n- Se relaxer pour performer\n- S'initier à l'imagerie mentale et optimiser sa concentration\n- Booster sa motivation et réguler avec efficacité son énergie\n- Établir sa routine de performance",
+    "description": "Je vous propose des ateliers collectifs, de 6 à 10 personnes, pour vivre une saison plus performante et sereine. 7 thèmes au fil de la saison :\n\n- Fixer ses objectifs pour une saison performante\n- Améliorer sa gestion des émotions\n- Augmenter sa confiance en soi\n- Se relaxer pour performer\n- S'initier à l'imagerie mentale et optimiser sa concentration\n- Booster sa motivation et réguler avec efficacité son énergie\n- Établir sa routine de performance\n\nDates sur demande, le lundi, le week-end ou le vendredi en fin de journée, à Avignon, dans la Drôme ou en visio. Contactez-moi pour organiser un atelier.",
     "image": null
   },
   {
     "slug": "preparation-mentale-collective-etudiants",
     "name": "Ateliers de préparation mentale pour étudiants",
     "tagLine": "2 h · 30 € par personne",
-    "description": "Je vous propose des ateliers collectifs, de 6 à 10 personnes, pour aborder vos études, vos examens et vos oraux avec plus de sérénité. Vous apprendrez à :\n\n- vous fixer des objectifs clairs et précis pour l'année et rester concentré sur l'essentiel\n- mieux gérer vos émotions\n- augmenter votre confiance en vous\n- vous relaxer, car pour être performant il faut aussi savoir se relaxer\n- optimiser votre concentration\n- booster votre motivation\n- parler face à un jury\n- communiquer efficacement dans un groupe, notamment pour un travail commun",
+    "description": "Je vous propose des ateliers collectifs, de 6 à 10 personnes, pour aborder vos études, vos examens et vos oraux avec plus de sérénité. Vous apprendrez à :\n\n- vous fixer des objectifs clairs et précis pour l'année et rester concentré sur l'essentiel\n- mieux gérer vos émotions\n- augmenter votre confiance en vous\n- vous relaxer, car pour être performant il faut aussi savoir se relaxer\n- optimiser votre concentration\n- booster votre motivation\n- parler face à un jury\n- communiquer efficacement dans un groupe, notamment pour un travail commun\n\nDates sur demande, le lundi, le week-end ou le vendredi en fin de journée, à Avignon, dans la Drôme ou en visio. Contactez-moi pour organiser un atelier.",
     "image": null
   },
   {
     "slug": "ateliers-parents",
     "name": "Ateliers pour parents de compétiteurs",
     "tagLine": "1 h 30 · 25 € par personne",
-    "description": "Des ateliers de 6 à 10 personnes pour mieux comprendre ce que vit votre enfant et trouver votre juste place pour l'accompagner, sans ajouter de pression. 4 thèmes au choix.",
+    "description": "Des ateliers de 6 à 10 personnes pour mieux comprendre ce que vit votre enfant et trouver votre juste place pour l'accompagner, sans ajouter de pression. 4 thèmes au choix.\n\nDates sur demande, le lundi, le week-end ou le vendredi en fin de journée, à Avignon, dans la Drôme ou en visio. Contactez-moi pour organiser un atelier.",
     "image": null
   },
   {
     "slug": "coaching-entreprise",
     "name": "Coaching entreprise",
     "tagLine": "Sur devis",
-    "description": "Coaching individuel à partir de 140 € l'heure, accompagnement d'équipe à partir de 500 € la demi-journée et 900 € la journée. Chaque intervention fait l'objet d'un devis, construit selon les besoins de votre entreprise.",
+    "description": "Coaching individuel à partir de 140 € l'heure, accompagnement d'équipe à partir de 500 € la demi-journée et 900 € la journée. Chaque intervention fait l'objet d'un devis, construit selon les besoins de votre entreprise.\n\nContactez-moi pour en parler.",
     "image": null
   }
 ]
