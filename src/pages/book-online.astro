@@ -20,7 +20,7 @@ const contactHref = (name: string) =>
     <div class="wrap stack-lg">
       <div class="grid-3">
         {services.map((service) => (
-          <article class="panel-card">
+          <article class="panel-card service-card">
             {service.image && <img src={service.image} alt="" loading="lazy" style="border-radius: 0.8rem; aspect-ratio: 3/2; object-fit: cover; width: 100%" />}
             {service.tagLine && <p class="eyebrow">{service.tagLine}</p>}
             <h2 style="font-size: var(--step-2)">{service.name}</h2>
@@ -38,10 +38,10 @@ const contactHref = (name: string) =>
               })}
             </div>
             {service.bookable === false
-              ? <a class="btn btn-primary" href={contactHref(service.name)}>Me contacter</a>
+              ? <a class="btn btn-primary service-cta" href={contactHref(service.name)}>Me contacter</a>
               : onlineBooking
-                ? <button class="btn btn-primary" type="button" data-book data-client-id={clientId} data-service-id={service.id}>Réserver</button>
-                : <a class="btn btn-primary" href={site.phoneHref}>Appeler le {site.phone}</a>}
+                ? <button class="btn btn-primary service-cta" type="button" data-book data-client-id={clientId} data-service-id={service.id}>Réserver</button>
+                : <a class="btn btn-primary service-cta" href={site.phoneHref}>Appeler le {site.phone}</a>}
           </article>
         ))}
       </div>
