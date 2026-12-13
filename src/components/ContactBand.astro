@@ -1,8 +1,8 @@
 ---
-import { site, contactForm } from '../config/site';
-const formId = import.meta.env.PUBLIC_WIX_FORM_ID;
-const clientId = import.meta.env.PUBLIC_WIX_CLIENT_ID;
-const showForm = Boolean(formId && clientId);
+import { site } from '../config/site';
+// Formulaire de contact : géré par Netlify Forms (chaque message est envoyé par e-mail à Sabine,
+// réglage dans Netlify › Gérer › Forms › Form notifications).
+const page = Astro.url.pathname;
 // « preparation » : seule la préparation mentale propose l'entretien offert de 30 min.
 interface Props { audience?: 'particuliers' | 'entreprises' | 'preparation' }
 const { audience = 'particuliers' } = Astro.props;
@@ -41,24 +41,27 @@ const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de
           <button class="copy-email" type="button" data-copy={site.email}>Copier l'adresse</button>
         </span>
       </address>
-      {showForm && (
-        <form class="form" id="contact-form" data-form-id={formId} data-client-id={clientId} data-fields={JSON.stringify(contactForm.fields)}>
-          <label for="contact-name">Nom
-            <input id="contact-name" name="name" autocomplete="name" required />
-          </label>
-          <label for="contact-email">E-mail
-            <input id="contact-email" name="email" type="email" autocomplete="email" required />
-          </label>
-          <label for="contact-phone">Téléphone
-            <input id="contact-phone" name="phone" type="tel" autocomplete="tel" />
-          </label>
-          <label for="contact-message">Votre message
-            <textarea id="contact-message" name="message" rows="4" required></textarea>
-          </label>
-          <button class="btn btn-primary" type="submit">Envoyer le message</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
-      )}
+      <form class="form" id="contact-form" name="contact" method="POST" action="/merci" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact" />
+        <input type="hidden" name="page" value={page} />
+        <p class="visually-hidden" aria-hidden="true">
+          <label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+        </p>
+        <label for="contact-name">Nom
+          <input id="contact-name" name="nom" autocomplete="name" required />
+        </label>
+        <label for="contact-email">E-mail
+          <input id="contact-email" name="email" type="email" autocomplete="email" required />
+        </label>
+        <label for="contact-phone">Téléphone (facultatif)
+          <input id="contact-phone" name="telephone" type="tel" autocomplete="tel" />
+        </label>
+        <label for="contact-message">Votre message
+          <textarea id="contact-message" name="message" rows="4" required></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Envoyer le message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -76,30 +79,21 @@ const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de
     });
   });
 </script>
-{showForm && (
-  <script>
-    import { createClient, OAuthStrategy } from '@wix/sdk';
-    import { submissions } from '@wix/forms';
-
-    const form = document.querySelector<HTMLFormElement>('#contact-form');
-    form?.addEventListener('submit', async (event) => {
+<script>
+  // Envoi sans quitter la page ; sans JavaScript, le formulaire mène à la page /merci.
+  document.querySelectorAll<HTMLFormElement>('form[name="contact"]').forEach((form) => {
+    form.addEventListener('submit', async (event) => {
       event.preventDefault();
       const status = form.querySelector<HTMLElement>('.form-status')!;
-      const button = form.querySelector<HTMLButtonElement>('button')!;
-      const keys = JSON.parse(form.dataset.fields!) as Record<string, string>;
-      const data = new FormData(form);
-      const values: Record<string, string> = {};
-      for (const [field, key] of Object.entries(keys)) {
-        const value = String(data.get(field) ?? '').trim();
-        if (value) values[key] = value;
-      }
+      const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
       button.disabled = true;
       status.textContent = 'Envoi en cours…';
       try {
-        const wix = createClient({ modules: { submissions }, auth: OAuthStrategy({ clientId: form.dataset.clientId! }) });
-        await wix.submissions.createSubmission({ formId: form.dataset.formId!, submissions: values });
+        const body = new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString();
+        const response = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+        if (!response.ok) throw new Error(String(response.status));
         form.reset();
-        status.textContent = 'Message envoyé. Je vous réponds rapidement.';
+        status.textContent = 'Message envoyé, merci ! Je vous réponds rapidement.';
       } catch (error) {
         console.error(error);
         status.textContent = "Le message n'a pas pu être envoyé. Appelez-moi au 06.70.79.24.63 ou réessayez dans un instant.";
@@ -107,5 +101,5 @@ const devisHref = `mailto:${site.email}?subject=${encodeURIComponent('Demande de
         button.disabled = false;
       }
     });
-  </script>
-)}
+  });
+</script>

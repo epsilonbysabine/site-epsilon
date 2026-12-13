@@ -21,8 +21,9 @@ Sans `PUBLIC_WIX_CLIENT_ID`, le site se construit quand même : il utilise la co
 1. Dans le tableau de bord Wix du site : **Paramètres > Paramètres Headless > Créer une application OAuth**.
 2. Copier l'**identifiant client** dans `PUBLIC_WIX_CLIENT_ID` (fichier `.env` en local, variable d'environnement chez l'hébergeur).
 3. Dans l'application OAuth, ajouter le domaine du site aux **domaines de redirection autorisés** (nécessaire pour le retour après réservation).
-4. Facultatif, formulaire de contact : créer un formulaire dans Wix Forms, mettre son identifiant dans `PUBLIC_WIX_FORM_ID`
-   et faire correspondre les clés des champs dans `src/config/site.ts` (`contactForm.fields`).
+
+Formulaire de contact : Netlify Forms (formulaire `contact` dans `src/components/ContactBand.astro`).
+Les messages arrivent dans Netlify › Gérer › Forms, et par e-mail grâce à une notification « Email » sur ce formulaire.
 
 | Fonction | Source Wix | Où dans le code |
 | --- | --- | --- |

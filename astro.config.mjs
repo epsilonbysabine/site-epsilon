@@ -7,7 +7,7 @@ export default defineConfig({
   site: 'https://epsilonbysabine.com',
   trailingSlash: 'ignore',
   // Plan du site pour Google (sitemap-index.xml) ; pages masquées et 404 exclues.
-  integrations: [sitemap({ filter: (page) => !/\/(404|mespartenaires|ateliers-developpement-personnel)\/?$/.test(page) })],
+  integrations: [sitemap({ filter: (page) => !/\/(404|merci|mespartenaires|ateliers-developpement-personnel)\/?$/.test(page) })],
   redirects: {
     // Anciennes adresses du site Wix
     '/general-8': '/creativite-innovation',

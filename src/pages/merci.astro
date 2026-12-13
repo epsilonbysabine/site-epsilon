@@ -1,0 +1,10 @@
+---
+// Page affichée après l'envoi du formulaire de contact quand le JavaScript est désactivé.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+---
+<Base title="Message envoyé | Epsilon" contact={false}>
+  <PageHead cta={false} eyebrow="Contact" title="Merci pour votre message" lead="Je l'ai bien reçu et je vous réponds rapidement.">
+    <p style="margin-top: 2rem"><a class="btn btn-primary" href="/">Revenir à l'accueil</a></p>
+  </PageHead>
+</Base>

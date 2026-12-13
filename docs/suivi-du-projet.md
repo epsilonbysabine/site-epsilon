@@ -138,6 +138,12 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - **Netlify, crédits épuisés (13/12/2026)** : le forfait gratuit fonctionne avec des crédits mensuels ; chaque publication en consomme. Après de nombreuses publications, Netlify a suspendu les nouvelles publications jusqu'au prochain cycle de facturation (le site reste en ligne, dans sa dernière version, qui contient toutes les modifications du 13/12). Pour économiser : `netlify.toml` ne republie plus quand seuls docs/ ou le README changent, et les modifications du site seront regroupées.
 - Variable `PUBLIC_WIX_CLIENT_ID` créée par Sabine dans Netlify (Gérer › Keys and secrets), non secrète, le 13/12/2026. Elle sera prise en compte à la prochaine publication, dès que Netlify aura de nouveau des crédits : à vérifier ce jour-là (blog et prestations venant de Wix). Le site étant construit à l'avance, un nouvel article publié dans Wix n'apparaît qu'après un nouveau déploiement.
 
+## Formulaire de contact (13 décembre 2026)
+
+- Le bloc Contact (en bas de la plupart des pages, cible des boutons « Me contacter ») contient un formulaire : nom, e-mail, téléphone (facultatif), message. Il passe par **Netlify Forms** (plus besoin de formulaire Wix ; `@wix/forms` retiré). La page d'où vient le message est jointe. Anti-spam : champ piège invisible. Page `/merci` si le JavaScript est désactivé.
+- À faire par Sabine dans Netlify, **avant** la prochaine publication : Gérer › Forms › activer la détection des formulaires (« Enable form detection »). Après la publication : ajouter une notification par e-mail sur le formulaire « contact » vers epsilonbysabine@gmail.com.
+- Bouton « Copier l'adresse » à côté de l'e-mail, e-mail aussi dans le bas de page.
+
 ## Reste à faire
 
 - Vérifier dans Search Console que le sitemap passe en « Opération effectuée » et que l'icône Epsilon remplace l'ancienne icône Wix.

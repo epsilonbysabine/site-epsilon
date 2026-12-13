@@ -79,15 +79,6 @@ export const sitemap = [
 
 // Formulaire de contact Wix Forms : associez chaque champ du site à la clé du champ
 // dans votre formulaire Wix (visible dans l'éditeur du formulaire, « Clé du champ »).
-export const contactForm = {
-  fields: {
-    name: 'first_name',
-    email: 'email',
-    phone: 'phone',
-    message: 'message',
-  },
-};
-
 // Sous-pages : lien de retour vers la page dont elles dépendent, pour ne pas se perdre.
 export const parentPages: Record<string, { label: string; href: string }> = {
   '/ateliers-preparation-mentale': { label: 'Ateliers', href: '/ateliers' },

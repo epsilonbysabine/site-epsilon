@@ -21,7 +21,6 @@
     "@fontsource-variable/source-serif-4": "^5.3.1",
     "@wix/blog": "^1.0.724",
     "@wix/bookings": "^1.0.1792",
-    "@wix/forms": "^1.0.545",
     "@wix/redirects": "^1.0.134",
     "@wix/sdk": "^1.21.18",
     "astro": "^7.4.12"
