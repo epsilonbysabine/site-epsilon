@@ -134,6 +134,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Testé par Claude avec cet ID : le blog (6 articles) et les 8 prestations viennent bien de Wix.
 - Code corrigé : prestations dans l'ordre de Wix, sans photo (cartes homogènes) ; bouton « Réserver » transmis à Wix avec l'identifiant de la prestation (sans lui, Wix refusait) ; « Me contacter » pour les ateliers et le coaching entreprise (pas de réservation en ligne).
 - **Bloquant avant de mettre l'ID client dans Netlify** : Wix envoie les clients vers ses pages de réservation sur www.epsilonbysabine.com, qui affiche maintenant le site Netlify. Il faut changer le « Domaine des pages Wix » (Paramètres de Headless › Gérer les URL › Gérer le domaine) vers une adresse servie par Wix, par exemple un sous-domaine `reservation.epsilonbysabine.com`.
+- Wix ne propose pas d'option « sous-domaine » simple dans Domaines (menus « … » et « Ajouter un domaine existant » vérifiés). Solution retenue pour l'instant : réservation par téléphone. Réglage `onlineBooking = false` dans `src/config/site.ts` : les boutons des 4 prestations individuelles deviennent « Appeler le 06.70.79.24.63 ». À passer à `true` quand les pages Wix auront leur propre adresse.
 - Ensuite : Netlify › Project configuration › Environment variables › `PUBLIC_WIX_CLIENT_ID`, puis relancer un déploiement. Le site étant construit à l'avance, un nouvel article publié dans Wix n'apparaît qu'après un nouveau déploiement.
 
 ## Reste à faire

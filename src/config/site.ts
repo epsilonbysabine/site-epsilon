@@ -14,6 +14,11 @@ export const site = {
   ],
 };
 
+// Réservation en ligne par Wix Bookings. false = bouton « Appeler » à la place de « Réserver ».
+// À passer à true quand les pages de réservation Wix auront une adresse à elles
+// (ex. reservation.epsilonbysabine.com), car www.epsilonbysabine.com affiche maintenant ce site.
+export const onlineBooking = false;
+
 // Pages que l'on peut masquer sans les supprimer : false = page invisible
 // (plus de liens vers elle, et son adresse renvoie vers la page Préparation mentale).
 export const visiblePages = {
