@@ -120,7 +120,15 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Lieux dans Wix (mis à jour par Claude) : « Avignon – Centre Medikinos » (rue du Mourelet, ou en extérieur), « Drôme » (en extérieur, sans adresse) et « En visio ». Avignon les lundi, vendredi, samedi et dimanche ; Drôme les mardi, mercredi et jeudi ; visio tous les jours sur les mêmes horaires. Réglé et vérifié sur la séance individuelle ; à étendre aux autres prestations.
 - Ateliers collectifs : le lundi, le week-end ou le vendredi en fin de journée.
 - Paiement choisi : en ligne ou sur place. Pour le paiement en ligne, Sabine doit relier un moyen de paiement dans Wix (Paramètres › Accepter les paiements : Wix Payments, Stripe ou PayPal) ; elle voit avec son banquier.
-- Wix Bookings contient encore les 5 anciennes prestations (Coaching entreprise 200 €, Ateliers étudiants 30 €, Entretien découverte gratuit, Préparation mentale collective sportifs 40 €, Préparation mentale individuelle 60 €). À mettre à jour avec les 7 prestations du site, après les choix de Sabine (horaires, paiement, lieu ou visio).
+- Prestations Wix Bookings remplacées par Claude le 13/12/2026 (8 prestations, dans cet ordre) :
+  1. Premier entretien offert (30 min, gratuit) ;
+  2. Profil de performance (2 h 30, 210 € ou 270 € selon le profil choisi par le client) ;
+  3. Séance de préparation mentale (30 min) : 40 € ou 50 € ;
+  4. Séance de préparation mentale (1 h) : 70 € ou 90 € ;
+  5. Ateliers pour sportifs (2 h, 30 €), 6. Ateliers pour étudiants (2 h, 30 €), 7. Ateliers pour parents (1 h 30, 25 €) : sur demande, réservation en ligne désactivée (pas encore de dates) ;
+  8. Coaching entreprise : sur devis, réservation en ligne désactivée.
+  Wix n'accepte qu'un seul choix par prestation (durée ou profil), d'où deux prestations de séance. Le client choisit « Étudiant, sportif d'un club partenaire » ou « Salarié, indépendant, dirigeant, sportif d'un club non partenaire ». Les anciennes prestations « COACHING ENTREPRISE » (200 €) et « PRÉPARATION MENTALE COLLECTIVE SPORTIFS » (40 €, patinoire) ont été supprimées. Toutes les prestations proposent Avignon, Drôme et visio ; paiement en ligne ou sur place.
+- La copie locale de la page Réservation (`services-snapshot.json`) a encore 7 prestations et dit « à Avignon ou en visio » : à aligner si Sabine veut mentionner la Drôme sur le site.
 
 ## Reste à faire
 
@@ -128,7 +136,7 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
 - Netlify : ajouter www.epsilonbysabine.com dans « Other addresses » si ce n'est pas fait.
 - Passer le dépôt GitHub en privé.
 - Fiche Google et LinkedIn : lien epsilonbysabine.com, bandeau LinkedIn.
-- Relier Wix (identifiant client OAuth dans Netlify › Keys and secrets › `PUBLIC_WIX_CLIENT_ID`) seulement après avoir créé dans Wix Bookings les 7 prestations de la page Réservation et mis à jour Wix Blog (blog fait le 13/12/2026).
+- Relier Wix (identifiant client OAuth dans Netlify › Keys and secrets › `PUBLIC_WIX_CLIENT_ID`) (Wix Blog et Wix Bookings sont prêts depuis le 13/12/2026).
 
 - Demander des avis Google (objectif 15 dans l'année) ; envoyer les nouveaux en capture pour les ajouter au site.
 - Clubs partenaires : noms et logos à fournir pour la page Préparation mentale.
