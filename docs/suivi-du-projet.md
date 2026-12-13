@@ -117,6 +117,8 @@ Résumé des échanges avec Claude (novembre 2026) pour reprendre le travail plu
   - « 2022 » retiré du titre « C'est bientôt l'heure du bilan… » ;
   - anciens liens coaching-epsilon.net remplacés par epsilonbysabine.com (articles Gestion du stress, Mission de l'employeur, Réunions d'entreprise) ; ancienne adresse mail remplacée par epsilonbysabine@gmail.com.
 - Horaires de Sabine dans Wix Bookings (mis à jour par Claude) : lundi, samedi et dimanche 8h-19h30 ; mardi 18h-20h30 ; mercredi, jeudi et vendredi 17h30-20h30. Les créneaux proposés sont pour l'instant espacés de 3 h (ancien réglage, à revoir avec les prestations).
+- Lieux dans Wix (mis à jour par Claude) : « Avignon – Centre Medikinos » (rue du Mourelet, ou en extérieur), « Drôme » (en extérieur, sans adresse) et « En visio ». Avignon les lundi, vendredi, samedi et dimanche ; Drôme les mardi, mercredi et jeudi ; visio tous les jours sur les mêmes horaires. Réglé et vérifié sur la séance individuelle ; à étendre aux autres prestations.
+- Ateliers collectifs : le lundi, le week-end ou le vendredi en fin de journée.
 - Paiement choisi : en ligne ou sur place. Pour le paiement en ligne, Sabine doit relier un moyen de paiement dans Wix (Paramètres › Accepter les paiements : Wix Payments, Stripe ou PayPal) ; elle voit avec son banquier.
 - Wix Bookings contient encore les 5 anciennes prestations (Coaching entreprise 200 €, Ateliers étudiants 30 €, Entretien découverte gratuit, Préparation mentale collective sportifs 40 €, Préparation mentale individuelle 60 €). À mettre à jour avec les 7 prestations du site, après les choix de Sabine (horaires, paiement, lieu ou visio).
 
